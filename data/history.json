@@ -8494,5 +8494,13 @@
     "practicality": "high",
     "published_at": "2026-11-28T16:49:46.494089+03:00",
     "score": 41
+  },
+  {
+    "arxiv_id": "2611.34576v1",
+    "title": "Procedure Inference as Memory: Learning Recruiter Decision Procedures from OKF-Structured Episodes in Multi-Session Hiring Assistants",
+    "theme": "AI-ассистенты",
+    "practicality": "high",
+    "published_at": "2026-11-29T16:55:36.538314+03:00",
+    "score": 38
   }
 ]

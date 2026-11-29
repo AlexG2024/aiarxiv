@@ -12,8 +12,8 @@
       "score": 38,
       "practicality": "high",
       "post_html": "<b>AI-ассистент: поиск информации</b>\n<i>Procedure Inference as Memory: Learning Recruiter Decision Procedures from OKF-Structured Episodes in Multi-Session Hiring Assistants</i>\n\nРабота описывает AI-ассистента, который помогает AI лучше искать и отбирать нужную информацию.\n\n<b>Что сделали:</b> Исследователи сравнивают подходы и проверяют, что работает лучше и объясняют, как AI может лучше искать и отбирать нужную информацию.\n\n<b>Какие проблемы решает:</b> Уменьшают число ручных действий, делают помощь AI более последовательной и упрощают выполнение повседневных задач\n\n<b>Где пригодится:</b> В корпоративных помощниках, чат-ботах и рабочих AI-сценариях\n\n<b>Рекомендация:</b> стоит следить за тем, как такие помощники подключают инструменты, работают с памятью и справляются с реальными задачами\n\n<b>Вывод:</b> AI-ассистенты становятся полезнее, когда их проверяют не на демо, а на реальных задачах пользователя.\n\n<b>Детали:</b> Praveen Kumar Bodigutla и еще 3 | Artificial Intelligence, Human-Computer Interaction, Information Retrieval | 25.11.2026\n\n<a href=\"https://arxiv.org/abs/2611.34576v1\">arXiv</a> | <a href=\"https://arxiv.org/pdf/2611.34576v1\">PDF</a>",
-      "published": false,
-      "published_at": null
+      "published": true,
+      "published_at": "2026-11-29T16:55:36.538314+03:00"
     },
     {
       "slot": 2,
