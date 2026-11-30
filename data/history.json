@@ -8502,5 +8502,13 @@
     "practicality": "high",
     "published_at": "2026-11-29T16:55:36.538314+03:00",
     "score": 38
+  },
+  {
+    "arxiv_id": "2611.35508v1",
+    "title": "From Visual Similarity to Exact Match: Joint Mining of Product and User Interactions for VLM Ranking in E-commerce Multimodal Search",
+    "theme": "multimodal AI",
+    "practicality": "high",
+    "published_at": "2026-11-30T19:29:47.437262+03:00",
+    "score": 42
   }
 ]
