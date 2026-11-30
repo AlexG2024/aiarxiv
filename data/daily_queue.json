@@ -1,6 +1,127 @@
 {
   "date": "2026-11-30",
   "timezone": "Europe/Moscow",
-  "status": "empty",
-  "items": []
+  "status": "ready",
+  "items": [
+    {
+      "slot": 1,
+      "scheduled_time_iso": "2026-11-30T08:10:00+03:00",
+      "arxiv_id": "2611.35508v1",
+      "title": "From Visual Similarity to Exact Match: Joint Mining of Product and User Interactions for VLM Ranking in E-commerce Multimodal Search",
+      "theme": "multimodal AI",
+      "score": 42,
+      "practicality": "high",
+      "post_html": "<b>Multimodal AI: поиск информации</b>\n<i>From Visual Similarity to Exact Match: Joint Mining of Product and User Interactions for VLM Ranking in E-commerce Multimodal Search</i>\n\nВ центре статьи фреймворк, который помогает AI одновременно работать с несколькими типами данных.\n\n<b>Что сделали:</b> В статье предлагают структуру решения для практического использования и разбирают, как AI может одновременно работать с несколькими типами данных.\n\n<b>Какие проблемы решает:</b> Помогают объединять разные типы данных в одном сценарии и делают AI ближе к реальному способу восприятия информации человеком\n\n<b>Где пригодится:</b> В сервисах, где AI одновременно работает с текстом, изображениями и аудио\n\n<b>Рекомендация:</b> стоит следить, насколько хорошо модель связывает несколько типов данных, а не просто обрабатывает их по отдельности\n\n<b>Вывод:</b> Следующий шаг для multimodal AI — не просто видеть и слышать, а связывать это в полезное действие.\n\n<b>Детали:</b> Qing Liu и еще 7 | Information Retrieval, Artificial Intelligence, Computer Vision | 26.11.2026\n\n<a href=\"https://arxiv.org/abs/2611.35508v1\">arXiv</a> | <a href=\"https://arxiv.org/pdf/2611.35508v1\">PDF</a>",
+      "published": false,
+      "published_at": null
+    },
+    {
+      "slot": 2,
+      "scheduled_time_iso": "2026-11-30T09:10:00+03:00",
+      "arxiv_id": "2611.35363v1",
+      "title": "Knowledge Graph-Guided Temporal Behavior Interpretation with a Local LLM Agent in Smart Homes",
+      "theme": "AI-агенты",
+      "score": 39,
+      "practicality": "high",
+      "post_html": "<b>AI-агент: практическое применение</b>\n<i>Knowledge Graph-Guided Temporal Behavior Interpretation with a Local LLM Agent in Smart Homes</i>\n\nАвторы представили AI-ассистента, который помогает AI самостоятельнее выполнять цепочки действий.\n\n<b>Что сделали:</b> Авторы предлагают структуру решения для практического использования и показывают, как AI может самостоятельнее выполнять цепочки действий.\n\n<b>Какие проблемы решает:</b> Снижают долю ручной координации, помогают автоматизировать цепочки действий и делают AI полезнее в сложных workflow\n\n<b>Где пригодится:</b> В автоматизации задач, многошаговых workflow и AI-операторах\n\n<b>Рекомендация:</b> имеет смысл смотреть не только на идею агента, но и на качество orchestration, tool use и контроля ошибок\n\n<b>Вывод:</b> Главный вопрос для агентных систем уже не только в автономности, но и в надежном выполнении цепочки действий.\n\n<b>Детали:</b> Tianle Hu и еще 2 | Artificial Intelligence | 26.11.2026\n\n<a href=\"https://arxiv.org/abs/2611.35363v1\">arXiv</a> | <a href=\"https://arxiv.org/pdf/2611.35363v1\">PDF</a>",
+      "published": false,
+      "published_at": null
+    },
+    {
+      "slot": 3,
+      "scheduled_time_iso": "2026-11-30T10:10:00+03:00",
+      "arxiv_id": "2611.35227v1",
+      "title": "\"Please Reach Out\": Evaluating LLM Referrals to Professional Support After Mental Health Disclosures",
+      "theme": "AI в медицине",
+      "score": 38,
+      "practicality": "high",
+      "post_html": "<b>AI в медицине: здоровье</b>\n<i>&quot;Please Reach Out&quot;: Evaluating LLM Referrals to Professional Support After Mental Health Disclosures</i>\n\nРабота описывает фреймворк, который помогает AI лучше разбирать симптомы и помогать в первичной оценке состояния.\n\n<b>Что сделали:</b> Исследователи предлагают структуру решения для практического использования и объясняют, как AI может лучше разбирать симптомы и помогать в первичной оценке состояния.\n\n<b>Какие проблемы решает:</b> Помогают быстрее ориентироваться в симптомах, снижать неопределенность на первом этапе и делать health-сервисы понятнее для пользователя\n\n<b>Где пригодится:</b> В health-приложениях, цифровом триаже и медицинских помощниках\n\n<b>Рекомендация:</b> важно воспринимать такие работы как исследование направления, а не как готовую замену врачу или медицинскому совету\n\n<b>Вывод:</b> AI в медицине движется в сторону более понятных и прикладных сценариев, но требует особенно осторожной оценки.\n\n<b>Детали:</b> Micah Benson и еще 6 | Natural Language Processing | 25.11.2026\n\n<a href=\"https://arxiv.org/abs/2611.35227v1\">arXiv</a> | <a href=\"https://arxiv.org/pdf/2611.35227v1\">PDF</a>",
+      "published": false,
+      "published_at": null
+    },
+    {
+      "slot": 4,
+      "scheduled_time_iso": "2026-11-30T11:10:00+03:00",
+      "arxiv_id": "2611.34635v1",
+      "title": "ZeroHero: Training Small Language Agents from Scratch",
+      "theme": "AI-агенты",
+      "score": 35,
+      "practicality": "high",
+      "post_html": "<b>AI-агент: поиск информации</b>\n<i>ZeroHero: Training Small Language Agents from Scratch</i>\n\nВ центре статьи AI-агента, который помогает AI лучше искать и отбирать нужную информацию.\n\n<b>Что сделали:</b> В статье предлагают структуру решения для практического использования и разбирают, как AI может лучше искать и отбирать нужную информацию.\n\n<b>Какие проблемы решает:</b> Снижают долю ручной координации, помогают автоматизировать цепочки действий и делают AI полезнее в сложных workflow\n\n<b>Где пригодится:</b> В автоматизации задач, многошаговых workflow и AI-операторах\n\n<b>Рекомендация:</b> имеет смысл смотреть не только на идею агента, но и на качество orchestration, tool use и контроля ошибок\n\n<b>Вывод:</b> Главный вопрос для агентных систем уже не только в автономности, но и в надежном выполнении цепочки действий.\n\n<b>Детали:</b> Nikita Sorokin и еще 3 | Artificial Intelligence | 25.11.2026\n\n<a href=\"https://arxiv.org/abs/2611.34635v1\">arXiv</a> | <a href=\"https://arxiv.org/pdf/2611.34635v1\">PDF</a>",
+      "published": false,
+      "published_at": null
+    },
+    {
+      "slot": 5,
+      "scheduled_time_iso": "2026-11-30T12:10:00+03:00",
+      "arxiv_id": "2611.35332v1",
+      "title": "STAGE-Med: A Multi-Agent Framework for Interactive Medical Diagnosis Based on Structured Action Spaces and Global Exploration",
+      "theme": "AI в медицине",
+      "score": 34,
+      "practicality": "high",
+      "post_html": "<b>AI в медицине: медицинские сценарии</b>\n<i>STAGE-Med: A Multi-Agent Framework for Interactive Medical Diagnosis Based on Structured Action Spaces and Global Exploration</i>\n\nРабота описывает AI-агента, который помогает AI аккуратнее работать в медицинских сценариях.\n\n<b>Что сделали:</b> Исследователи предлагают структуру решения для практического использования и объясняют, как AI может аккуратнее работать в медицинских сценариях.\n\n<b>Какие проблемы решает:</b> Помогают быстрее ориентироваться в симптомах, снижать неопределенность на первом этапе и делать health-сервисы понятнее для пользователя\n\n<b>Где пригодится:</b> В health-приложениях, цифровом триаже и медицинских помощниках\n\n<b>Рекомендация:</b> важно воспринимать такие работы как исследование направления, а не как готовую замену врачу или медицинскому совету\n\n<b>Вывод:</b> AI в медицине движется в сторону более понятных и прикладных сценариев, но требует особенно осторожной оценки.\n\n<b>Детали:</b> Weiqi Li и еще 3 | cs.MA, Artificial Intelligence | 25.11.2026\n\n<a href=\"https://arxiv.org/abs/2611.35332v1\">arXiv</a> | <a href=\"https://arxiv.org/pdf/2611.35332v1\">PDF</a>",
+      "published": false,
+      "published_at": null
+    },
+    {
+      "slot": 6,
+      "scheduled_time_iso": "2026-11-30T13:10:00+03:00",
+      "arxiv_id": "2611.35465v1",
+      "title": "VideoNPC: Agentic Navigation with Multimodal Memory and Predictive Control for Long-Video Understanding",
+      "theme": "multimodal AI",
+      "score": 33,
+      "practicality": "high",
+      "post_html": "<b>Multimodal AI: работа с несколькими типами данных</b>\n<i>VideoNPC: Agentic Navigation with Multimodal Memory and Predictive Control for Long-Video Understanding</i>\n\nАвторы представили AI-агента, который помогает AI одновременно работать с несколькими типами данных.\n\n<b>Что сделали:</b> Авторы предлагают структуру решения для практического использования и показывают, как AI может одновременно работать с несколькими типами данных.\n\n<b>Какие проблемы решает:</b> Помогают объединять разные типы данных в одном сценарии и делают AI ближе к реальному способу восприятия информации человеком\n\n<b>Где пригодится:</b> В сервисах, где AI одновременно работает с текстом, изображениями и аудио\n\n<b>Рекомендация:</b> стоит следить, насколько хорошо модель связывает несколько типов данных, а не просто обрабатывает их по отдельности\n\n<b>Вывод:</b> Следующий шаг для multimodal AI — не просто видеть и слышать, а связывать это в полезное действие.\n\n<b>Детали:</b> Wei-Yao Wang и еще 4 | Computer Vision, Artificial Intelligence | 26.11.2026\n\n<a href=\"https://arxiv.org/abs/2611.35465v1\">arXiv</a> | <a href=\"https://arxiv.org/pdf/2611.35465v1\">PDF</a>",
+      "published": false,
+      "published_at": null
+    },
+    {
+      "slot": 7,
+      "scheduled_time_iso": "2026-11-30T14:10:00+03:00",
+      "arxiv_id": "2611.35159v1",
+      "title": "EmbedAnythingAV: Towards Omnimodal Embeddings for Autonomous Driving",
+      "theme": "multimodal AI",
+      "score": 33,
+      "practicality": "high",
+      "post_html": "<b>Multimodal AI: поиск информации</b>\n<i>EmbedAnythingAV: Towards Omnimodal Embeddings for Autonomous Driving</i>\n\nАвторы представили архитектуру, который помогает AI одновременно работать с несколькими типами данных.\n\n<b>Что сделали:</b> Авторы предлагают структуру решения для практического использования и показывают, как AI может одновременно работать с несколькими типами данных.\n\n<b>Какие проблемы решает:</b> Помогают объединять разные типы данных в одном сценарии и делают AI ближе к реальному способу восприятия информации человеком\n\n<b>Где пригодится:</b> В сервисах, где AI одновременно работает с текстом, изображениями и аудио\n\n<b>Рекомендация:</b> стоит следить, насколько хорошо модель связывает несколько типов данных, а не просто обрабатывает их по отдельности\n\n<b>Вывод:</b> Следующий шаг для multimodal AI — не просто видеть и слышать, а связывать это в полезное действие.\n\n<b>Детали:</b> Philip Jacobson и еще 7 | Computer Vision | 25.11.2026\n\n<a href=\"https://arxiv.org/abs/2611.35159v1\">arXiv</a> | <a href=\"https://arxiv.org/pdf/2611.35159v1\">PDF</a>",
+      "published": false,
+      "published_at": null
+    },
+    {
+      "slot": 8,
+      "scheduled_time_iso": "2026-11-30T15:10:00+03:00",
+      "arxiv_id": "2611.35236v1",
+      "title": "CephMaestro: A Safety-Gated AI Agent for Natural-Language Ceph Storage Management",
+      "theme": "AI safety и надежность",
+      "score": 32,
+      "practicality": "high",
+      "post_html": "<b>Надежность AI: безопасность AI</b>\n<i>CephMaestro: A Safety-Gated AI Agent for Natural-Language Ceph Storage Management</i>\n\nРабота описывает AI-агента, который помогает AI работать надежнее и безопаснее в реальных сценариях.\n\n<b>Что сделали:</b> Исследователи собирают прикладную систему под конкретный сценарий и объясняют, как AI может работать надежнее и безопаснее в реальных сценариях.\n\n<b>Какие проблемы решает:</b> Помогают раньше находить уязвимости, снижать риски и делать поведение AI более предсказуемым\n\n<b>Где пригодится:</b> В проверке AI-продуктов перед запуском и в настройке безопасного поведения моделей\n\n<b>Рекомендация:</b> полезно смотреть, как команды проверяют модели на уязвимости еще до выхода в продукт\n\n<b>Вывод:</b> Надежность и безопасность AI все сильнее становятся частью самого продукта, а не отдельной проверки в конце.\n\n<b>Детали:</b> Vladislav Esaulov, Lipeng Wan | cs.DC, Artificial Intelligence, cs.OS | 25.11.2026\n\n<a href=\"https://arxiv.org/abs/2611.35236v1\">arXiv</a> | <a href=\"https://arxiv.org/pdf/2611.35236v1\">PDF</a>",
+      "published": false,
+      "published_at": null
+    },
+    {
+      "slot": 9,
+      "scheduled_time_iso": "2026-11-30T16:10:00+03:00",
+      "arxiv_id": "2611.34624v1",
+      "title": "HoMe: Toward Practical Harness Optimization of Memory Systems for AI Assistants",
+      "theme": "AI-ассистенты",
+      "score": 32,
+      "practicality": "high",
+      "post_html": "<b>AI-ассистент: поиск и отбор данных</b>\n<i>HoMe: Toward Practical Harness Optimization of Memory Systems for AI Assistants</i>\n\nРабота описывает AI-ассистента, который помогает AI лучше находить нужные данные и контекст.\n\n<b>Что сделали:</b> Исследователи предлагают структуру решения для практического использования и объясняют, как AI может лучше находить нужные данные и контекст.\n\n<b>Какие проблемы решает:</b> Уменьшают число ручных действий, делают помощь AI более последовательной и упрощают выполнение повседневных задач\n\n<b>Где пригодится:</b> В корпоративных помощниках, чат-ботах и рабочих AI-сценариях\n\n<b>Рекомендация:</b> стоит следить за тем, как такие помощники подключают инструменты, работают с памятью и справляются с реальными задачами\n\n<b>Вывод:</b> AI-ассистенты становятся полезнее, когда их проверяют не на демо, а на реальных задачах пользователя.\n\n<b>Детали:</b> Yifei Xu и еще 8 | Artificial Intelligence, Machine Learning | 25.11.2026\n\n<a href=\"https://arxiv.org/abs/2611.34624v1\">arXiv</a> | <a href=\"https://arxiv.org/pdf/2611.34624v1\">PDF</a>",
+      "published": false,
+      "published_at": null
+    },
+    {
+      "slot": 10,
+      "scheduled_time_iso": "2026-11-30T17:10:00+03:00",
+      "arxiv_id": "2611.35311v1",
+      "title": "An agentic system for automated evidence-grounded echocardiography interpretation",
+      "theme": "AI-агенты",
+      "score": 31,
+      "practicality": "high",
+      "post_html": "<b>AI-агент: клинические сценарии</b>\n<i>An agentic system for automated evidence-grounded echocardiography interpretation</i>\n\nРабота описывает AI-агента, который помогает AI аккуратнее работать в медицинских сценариях.\n\n<b>Что сделали:</b> Исследователи собирают прикладную систему под конкретный сценарий и объясняют, как AI может аккуратнее работать в медицинских сценариях.\n\n<b>Какие проблемы решает:</b> Снижают долю ручной координации, помогают автоматизировать цепочки действий и делают AI полезнее в сложных workflow\n\n<b>Где пригодится:</b> В автоматизации задач, многошаговых workflow и AI-операторах\n\n<b>Рекомендация:</b> имеет смысл смотреть не только на идею агента, но и на качество orchestration, tool use и контроля ошибок\n\n<b>Вывод:</b> Главный вопрос для агентных систем уже не только в автономности, но и в надежном выполнении цепочки действий.\n\n<b>Детали:</b> Hanwen Xu и еще 6 | Artificial Intelligence | 25.11.2026\n\n<a href=\"https://arxiv.org/abs/2611.35311v1\">arXiv</a> | <a href=\"https://arxiv.org/pdf/2611.35311v1\">PDF</a>",
+      "published": false,
+      "published_at": null
+    }
+  ]
 }
