@@ -1,6 +1,127 @@
 {
   "date": "2026-12-01",
   "timezone": "Europe/Moscow",
-  "status": "empty",
-  "items": []
+  "status": "ready",
+  "items": [
+    {
+      "slot": 1,
+      "scheduled_time_iso": "2026-12-01T08:10:00+03:00",
+      "arxiv_id": "2611.41879v1",
+      "title": "Vision in the Era of Agents: Toward Recursive Self-Improvement",
+      "theme": "AI-агенты",
+      "score": 48,
+      "practicality": "high",
+      "post_html": "<b>AI-агент: поиск информации</b>\n<i>Vision in the Era of Agents: Toward Recursive Self-Improvement</i>\n\nАвторы представили AI-агента, который помогает AI лучше понимать и обрабатывать видео.\n\n<b>Что сделали:</b> Авторы собирают прикладную систему под конкретный сценарий и показывают, как AI может лучше понимать и обрабатывать видео.\n\n<b>Какие проблемы решает:</b> Снижают долю ручной координации, помогают автоматизировать цепочки действий и делают AI полезнее в сложных workflow\n\n<b>Где пригодится:</b> В автоматизации задач, многошаговых workflow и AI-операторах\n\n<b>Рекомендация:</b> имеет смысл смотреть не только на идею агента, но и на качество orchestration, tool use и контроля ошибок\n\n<b>Вывод:</b> Главный вопрос для агентных систем уже не только в автономности, но и в надежном выполнении цепочки действий.\n\n<b>Детали:</b> Dong Chen и еще 9 | Computer Vision | 30.11.2026\n\n<a href=\"https://arxiv.org/abs/2611.41879v1\">arXiv</a> | <a href=\"https://arxiv.org/pdf/2611.41879v1\">PDF</a>",
+      "published": false,
+      "published_at": null
+    },
+    {
+      "slot": 2,
+      "scheduled_time_iso": "2026-12-01T09:10:00+03:00",
+      "arxiv_id": "2611.41580v1",
+      "title": "OmniMemBench: Towards Scalable Evaluation of Long-Term Omni-Modal Agent Memory",
+      "theme": "AI-агенты",
+      "score": 44,
+      "practicality": "high",
+      "post_html": "<b>AI-агент: поиск и отбор данных</b>\n<i>OmniMemBench: Towards Scalable Evaluation of Long-Term Omni-Modal Agent Memory</i>\n\nВ центре статьи AI-агента, который помогает AI одновременно работать с несколькими типами данных.\n\n<b>Что сделали:</b> В статье собирают прикладную систему под конкретный сценарий и разбирают, как AI может одновременно работать с несколькими типами данных.\n\n<b>Какие проблемы решает:</b> Снижают долю ручной координации, помогают автоматизировать цепочки действий и делают AI полезнее в сложных workflow\n\n<b>Где пригодится:</b> В автоматизации задач, многошаговых workflow и AI-операторах\n\n<b>Рекомендация:</b> имеет смысл смотреть не только на идею агента, но и на качество orchestration, tool use и контроля ошибок\n\n<b>Вывод:</b> Главный вопрос для агентных систем уже не только в автономности, но и в надежном выполнении цепочки действий.\n\n<b>Детали:</b> Junhan Shi и еще 10 | Artificial Intelligence | 30.11.2026\n\n<a href=\"https://arxiv.org/abs/2611.41580v1\">arXiv</a> | <a href=\"https://arxiv.org/pdf/2611.41580v1\">PDF</a>",
+      "published": false,
+      "published_at": null
+    },
+    {
+      "slot": 3,
+      "scheduled_time_iso": "2026-12-01T10:10:00+03:00",
+      "arxiv_id": "2611.41408v1",
+      "title": "Programmatic Multimodal Memory: Learning to Read Long Videos with Code",
+      "theme": "multimodal AI",
+      "score": 39,
+      "practicality": "high",
+      "post_html": "<b>Multimodal AI: работа с несколькими типами данных</b>\n<i>Programmatic Multimodal Memory: Learning to Read Long Videos with Code</i>\n\nАвторы представили AI-агента, который помогает AI одновременно работать с несколькими типами данных.\n\n<b>Что сделали:</b> Авторы собирают прикладную систему под конкретный сценарий и показывают, как AI может одновременно работать с несколькими типами данных.\n\n<b>Какие проблемы решает:</b> Помогают объединять разные типы данных в одном сценарии и делают AI ближе к реальному способу восприятия информации человеком\n\n<b>Где пригодится:</b> В сервисах, где AI одновременно работает с текстом, изображениями и аудио\n\n<b>Рекомендация:</b> стоит следить, насколько хорошо модель связывает несколько типов данных, а не просто обрабатывает их по отдельности\n\n<b>Вывод:</b> Следующий шаг для multimodal AI — не просто видеть и слышать, а связывать это в полезное действие.\n\n<b>Детали:</b> Xuanming Shang и еще 8 | Computer Vision | 30.11.2026\n\n<a href=\"https://arxiv.org/abs/2611.41408v1\">arXiv</a> | <a href=\"https://arxiv.org/pdf/2611.41408v1\">PDF</a>",
+      "published": false,
+      "published_at": null
+    },
+    {
+      "slot": 4,
+      "scheduled_time_iso": "2026-12-01T11:10:00+03:00",
+      "arxiv_id": "2611.41405v1",
+      "title": "StreamDR: Benchmarking Deep Research on Streaming Video",
+      "theme": "AI для видео",
+      "score": 39,
+      "practicality": "high",
+      "post_html": "<b>AI для видео: поиск информации</b>\n<i>StreamDR: Benchmarking Deep Research on Streaming Video</i>\n\nАвторы представили AI-ассистента, который помогает AI одновременно работать с несколькими типами данных.\n\n<b>Что сделали:</b> Авторы предлагают структуру решения для практического использования и показывают, как AI может одновременно работать с несколькими типами данных.\n\n<b>Какие проблемы решает:</b> Снижают объем ручной работы с видео и делают визуальные AI-инструменты полезнее в реальной задаче\n\n<b>Где пригодится:</b> В видеоредакторах, анализе видео и автоматизации визуального контента\n\n<b>Рекомендация:</b> стоит смотреть на практическую пользу: скорость, качество и управляемость результата\n\n<b>Вывод:</b> AI для видео становится интереснее тогда, когда улучшает не только генерацию, но и реальный рабочий процесс.\n\n<b>Детали:</b> Duowen Chen и еще 6 | Computer Vision, Artificial Intelligence | 30.11.2026\n\n<a href=\"https://arxiv.org/abs/2611.41405v1\">arXiv</a> | <a href=\"https://arxiv.org/pdf/2611.41405v1\">PDF</a>",
+      "published": false,
+      "published_at": null
+    },
+    {
+      "slot": 5,
+      "scheduled_time_iso": "2026-12-01T12:10:00+03:00",
+      "arxiv_id": "2611.41288v1",
+      "title": "BioMed Harness: A Traceable, Self-Improving Agentic Platform for Liquid-Biopsy Biomarker Discovery and Patient Data Analytics",
+      "theme": "AI-агенты",
+      "score": 38,
+      "practicality": "high",
+      "post_html": "<b>AI-агент: клинические сценарии</b>\n<i>BioMed Harness: A Traceable, Self-Improving Agentic Platform for Liquid-Biopsy Biomarker Discovery and Patient Data Analytics</i>\n\nАвторы представили AI-агента, который помогает AI аккуратнее работать в медицинских сценариях.\n\n<b>Что сделали:</b> Авторы собирают прикладную систему под конкретный сценарий и показывают, как AI может аккуратнее работать в медицинских сценариях.\n\n<b>Какие проблемы решает:</b> Снижают долю ручной координации, помогают автоматизировать цепочки действий и делают AI полезнее в сложных workflow\n\n<b>Где пригодится:</b> В автоматизации задач, многошаговых workflow и AI-операторах\n\n<b>Рекомендация:</b> имеет смысл смотреть не только на идею агента, но и на качество orchestration, tool use и контроля ошибок\n\n<b>Вывод:</b> Главный вопрос для агентных систем уже не только в автономности, но и в надежном выполнении цепочки действий.\n\n<b>Детали:</b> Sophia Y. Liu, Xiang Li | Artificial Intelligence | 30.11.2026\n\n<a href=\"https://arxiv.org/abs/2611.41288v1\">arXiv</a> | <a href=\"https://arxiv.org/pdf/2611.41288v1\">PDF</a>",
+      "published": false,
+      "published_at": null
+    },
+    {
+      "slot": 6,
+      "scheduled_time_iso": "2026-12-01T13:10:00+03:00",
+      "arxiv_id": "2611.41685v1",
+      "title": "FrontierCowork: Benchmarking LLM Agents at the Frontier of Real-World Professional Work",
+      "theme": "AI-агенты",
+      "score": 38,
+      "practicality": "high",
+      "post_html": "<b>AI-агент: сравнение подходов</b>\n<i>FrontierCowork: Benchmarking LLM Agents at the Frontier of Real-World Professional Work</i>\n\nВ центре статьи AI-агента, который помогает AI одновременно работать с несколькими типами данных.\n\n<b>Что сделали:</b> В статье собирают прикладную систему под конкретный сценарий и разбирают, как AI может одновременно работать с несколькими типами данных.\n\n<b>Какие проблемы решает:</b> Снижают долю ручной координации, помогают автоматизировать цепочки действий и делают AI полезнее в сложных workflow\n\n<b>Где пригодится:</b> В автоматизации задач, многошаговых workflow и AI-операторах\n\n<b>Рекомендация:</b> имеет смысл смотреть не только на идею агента, но и на качество orchestration, tool use и контроля ошибок\n\n<b>Вывод:</b> Главный вопрос для агентных систем уже не только в автономности, но и в надежном выполнении цепочки действий.\n\n<b>Детали:</b> Zheng Jiang и еще 9 | Natural Language Processing | 30.11.2026\n\n<a href=\"https://arxiv.org/abs/2611.41685v1\">arXiv</a> | <a href=\"https://arxiv.org/pdf/2611.41685v1\">PDF</a>",
+      "published": false,
+      "published_at": null
+    },
+    {
+      "slot": 7,
+      "scheduled_time_iso": "2026-12-01T14:10:00+03:00",
+      "arxiv_id": "2611.41223v1",
+      "title": "Towards Trustworthy AI Agents through Ontologies, Knowledge Graphs and Agent Memory Management. A Joint Statement from the Olympia AI Data Infrastructure Summit 2026",
+      "theme": "AI-агенты",
+      "score": 38,
+      "practicality": "high",
+      "post_html": "<b>AI-агент: поиск информации</b>\n<i>Towards Trustworthy AI Agents through Ontologies, Knowledge Graphs and Agent Memory Management. A Joint Statement from the Olympia AI Data Infrastructure Summit 2026</i>\n\nВ центре статьи AI-ассистента, который помогает AI лучше искать и отбирать нужную информацию.\n\n<b>Что сделали:</b> В статье предлагают структуру решения для практического использования и разбирают, как AI может лучше искать и отбирать нужную информацию.\n\n<b>Какие проблемы решает:</b> Снижают долю ручной координации, помогают автоматизировать цепочки действий и делают AI полезнее в сложных workflow\n\n<b>Где пригодится:</b> В автоматизации задач, многошаговых workflow и AI-операторах\n\n<b>Рекомендация:</b> имеет смысл смотреть не только на идею агента, но и на качество orchestration, tool use и контроля ошибок\n\n<b>Вывод:</b> Главный вопрос для агентных систем уже не только в автономности, но и в надежном выполнении цепочки действий.\n\n<b>Детали:</b> Yannis Tzitzikas и еще 20 | Artificial Intelligence | 30.11.2026\n\n<a href=\"https://arxiv.org/abs/2611.41223v1\">arXiv</a> | <a href=\"https://arxiv.org/pdf/2611.41223v1\">PDF</a>",
+      "published": false,
+      "published_at": null
+    },
+    {
+      "slot": 8,
+      "scheduled_time_iso": "2026-12-01T15:10:00+03:00",
+      "arxiv_id": "2611.41425v1",
+      "title": "OpenQlaw-v2: A Unified Agentic AI Assistant for Analysis of 2D Quantum Materials",
+      "theme": "AI-ассистенты",
+      "score": 37,
+      "practicality": "high",
+      "post_html": "<b>AI-ассистент: работа с несколькими типами данных</b>\n<i>OpenQlaw-v2: A Unified Agentic AI Assistant for Analysis of 2D Quantum Materials</i>\n\nРабота описывает AI-ассистента, который помогает AI одновременно работать с несколькими типами данных.\n\n<b>Что сделали:</b> Исследователи показывают, как агентный подход можно использовать на практике и объясняют, как AI может одновременно работать с несколькими типами данных.\n\n<b>Какие проблемы решает:</b> Уменьшают число ручных действий, делают помощь AI более последовательной и упрощают выполнение повседневных задач\n\n<b>Где пригодится:</b> В корпоративных помощниках, чат-ботах и рабочих AI-сценариях\n\n<b>Рекомендация:</b> стоит следить за тем, как такие помощники подключают инструменты, работают с памятью и справляются с реальными задачами\n\n<b>Вывод:</b> AI-ассистенты становятся полезнее, когда их проверяют не на демо, а на реальных задачах пользователя.\n\n<b>Детали:</b> Sankalp Pandey и еще 5 | Machine Learning | 30.11.2026\n\n<a href=\"https://arxiv.org/abs/2611.41425v1\">arXiv</a> | <a href=\"https://arxiv.org/pdf/2611.41425v1\">PDF</a>",
+      "published": false,
+      "published_at": null
+    },
+    {
+      "slot": 9,
+      "scheduled_time_iso": "2026-12-01T16:10:00+03:00",
+      "arxiv_id": "2611.41123v1",
+      "title": "PRISM: A Personalized Dual-Memory Self-Evolving Framework",
+      "theme": "поиск и работа с информацией",
+      "score": 37,
+      "practicality": "high",
+      "post_html": "<b>AI для поиска: поиск и отбор данных</b>\n<i>PRISM: A Personalized Dual-Memory Self-Evolving Framework</i>\n\nАвторы представили AI-агента, который помогает AI лучше находить нужные данные и контекст.\n\n<b>Что сделали:</b> Авторы предлагают структуру решения для практического использования и показывают, как AI может лучше находить нужные данные и контекст.\n\n<b>Какие проблемы решает:</b> Снижают шум в поиске, помогают быстрее находить нужный контекст и улучшают качество итогового ответа\n\n<b>Где пригодится:</b> В поиске по документам, внутренних базах знаний и исследовательских задачах\n\n<b>Рекомендация:</b> стоит обратить внимание на то, как система ищет контекст, ранжирует результаты и проверяет качество ответа\n\n<b>Вывод:</b> Качество AI все чаще упирается не только в модель, но и в то, как она ищет и использует информацию.\n\n<b>Детали:</b> Qijia Zhuang и еще 6 | Artificial Intelligence | 30.11.2026\n\n<a href=\"https://arxiv.org/abs/2611.41123v1\">arXiv</a> | <a href=\"https://arxiv.org/pdf/2611.41123v1\">PDF</a>",
+      "published": false,
+      "published_at": null
+    },
+    {
+      "slot": 10,
+      "scheduled_time_iso": "2026-12-01T17:10:00+03:00",
+      "arxiv_id": "2611.40947v1",
+      "title": "TAR: Tool-Attributed Regularization for Search-Efficient Multimodal Agents",
+      "theme": "multimodal AI",
+      "score": 36,
+      "practicality": "high",
+      "post_html": "<b>Multimodal AI: поиск информации</b>\n<i>TAR: Tool-Attributed Regularization for Search-Efficient Multimodal Agents</i>\n\nВ центре статьи AI-агента, который помогает AI одновременно работать с несколькими типами данных.\n\n<b>Что сделали:</b> В статье смотрят, где система становится точнее, а где у нее остаются слабые места и разбирают, как AI может одновременно работать с несколькими типами данных.\n\n<b>Какие проблемы решает:</b> Помогают объединять разные типы данных в одном сценарии и делают AI ближе к реальному способу восприятия информации человеком\n\n<b>Где пригодится:</b> В сервисах, где AI одновременно работает с текстом, изображениями и аудио\n\n<b>Рекомендация:</b> стоит следить, насколько хорошо модель связывает несколько типов данных, а не просто обрабатывает их по отдельности\n\n<b>Вывод:</b> Следующий шаг для multimodal AI — не просто видеть и слышать, а связывать это в полезное действие.\n\n<b>Детали:</b> Yang Xu и еще 7 | Computer Vision, Artificial Intelligence, Natural Language Processing | 30.11.2026\n\n<a href=\"https://arxiv.org/abs/2611.40947v1\">arXiv</a> | <a href=\"https://arxiv.org/pdf/2611.40947v1\">PDF</a>",
+      "published": false,
+      "published_at": null
+    }
+  ]
 }
