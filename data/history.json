@@ -8510,5 +8510,13 @@
     "practicality": "high",
     "published_at": "2026-11-30T19:29:47.437262+03:00",
     "score": 42
+  },
+  {
+    "arxiv_id": "2612.05792v1",
+    "title": "Plato: A Conversational Multimodal Chatbot for Real-World Meal Logging and Nutrition Analysis",
+    "theme": "multimodal AI",
+    "practicality": "high",
+    "published_at": "2026-12-04T17:05:17.230682+03:00",
+    "score": 46
   }
 ]
