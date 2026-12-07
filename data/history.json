@@ -8534,5 +8534,13 @@
     "practicality": "high",
     "published_at": "2026-12-06T17:08:19.629006+03:00",
     "score": 44
+  },
+  {
+    "arxiv_id": "2612.06609v1",
+    "title": "SURGENT: A Benchmark for Tool-Using Agents on Cataract Surgical Videos",
+    "theme": "AI для видео",
+    "practicality": "high",
+    "published_at": "2026-12-07T19:35:55.874415+03:00",
+    "score": 55
   }
 ]
