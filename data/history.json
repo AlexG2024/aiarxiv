@@ -8542,5 +8542,13 @@
     "practicality": "high",
     "published_at": "2026-12-07T19:35:55.874415+03:00",
     "score": 55
+  },
+  {
+    "arxiv_id": "2612.10922v1",
+    "title": "PR-Agent: A Collaborative Multi-Agent System with Proposal-to-Resolution Reasoning for Few-Shot Medical Image Segmentation",
+    "theme": "AI в медицине",
+    "practicality": "high",
+    "published_at": "2026-12-08T19:58:59.796175+03:00",
+    "score": 44
   }
 ]
