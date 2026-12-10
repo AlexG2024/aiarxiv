@@ -8558,5 +8558,13 @@
     "practicality": "high",
     "published_at": "2026-12-09T21:39:15.941525+03:00",
     "score": 48
+  },
+  {
+    "arxiv_id": "2612.15167v1",
+    "title": "Static Benchmarks Are Not Enough: The Need for Dynamic, Adversarial Evaluation of PHI-Handling Medical Agents",
+    "theme": "AI safety и надежность",
+    "practicality": "high",
+    "published_at": "2026-12-10T23:31:23.076049+03:00",
+    "score": 47
   }
 ]
