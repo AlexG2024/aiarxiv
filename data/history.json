@@ -8566,5 +8566,13 @@
     "practicality": "high",
     "published_at": "2026-12-10T23:31:23.076049+03:00",
     "score": 47
+  },
+  {
+    "arxiv_id": "2612.17347v1",
+    "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
+    "theme": "multimodal AI",
+    "practicality": "high",
+    "published_at": "2026-12-12T23:21:17.232868+03:00",
+    "score": 53
   }
 ]
