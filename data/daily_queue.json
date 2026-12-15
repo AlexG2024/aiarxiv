@@ -1,6 +1,127 @@
 {
   "date": "2026-12-15",
   "timezone": "Europe/Moscow",
-  "status": "empty",
-  "items": []
+  "status": "ready",
+  "items": [
+    {
+      "slot": 1,
+      "scheduled_time_iso": "2026-12-15T08:10:00+03:00",
+      "arxiv_id": "2612.22527v1",
+      "title": "Evaluating and Improving Search Relevance in Two-sided Marketplaces with Human-Aligned Multimodal LLMs",
+      "theme": "multimodal AI",
+      "score": 41,
+      "practicality": "high",
+      "post_html": "<b>Multimodal AI: поиск информации</b>\n<i>Evaluating and Improving Search Relevance in Two-sided Marketplaces with Human-Aligned Multimodal LLMs</i>\n\nРабота описывает систему, который помогает AI одновременно работать с несколькими типами данных.\n\n<b>Что сделали:</b> Исследователи собирают прикладную систему под конкретный сценарий и объясняют, как AI может одновременно работать с несколькими типами данных.\n\n<b>Какие проблемы решает:</b> Помогают объединять разные типы данных в одном сценарии и делают AI ближе к реальному способу восприятия информации человеком\n\n<b>Где пригодится:</b> В сервисах, где AI одновременно работает с текстом, изображениями и аудио\n\n<b>Рекомендация:</b> стоит следить, насколько хорошо модель связывает несколько типов данных, а не просто обрабатывает их по отдельности\n\n<b>Вывод:</b> Следующий шаг для multimodal AI — не просто видеть и слышать, а связывать это в полезное действие.\n\n<b>Детали:</b> David Blincoe и еще 5 | Information Retrieval, Artificial Intelligence, Machine Learning | 14.12.2026\n\n<a href=\"https://arxiv.org/abs/2612.22527v1\">arXiv</a> | <a href=\"https://arxiv.org/pdf/2612.22527v1\">PDF</a>",
+      "published": false,
+      "published_at": null
+    },
+    {
+      "slot": 2,
+      "scheduled_time_iso": "2026-12-15T09:10:00+03:00",
+      "arxiv_id": "2612.22002v1",
+      "title": "dMRI-Agent: An LLM-Driven Intelligent Agent for Automating Computational Diffusion MRI Workflows",
+      "theme": "AI-агенты",
+      "score": 40,
+      "practicality": "high",
+      "post_html": "<b>AI-агент: клинические сценарии</b>\n<i>dMRI-Agent: An LLM-Driven Intelligent Agent for Automating Computational Diffusion MRI Workflows</i>\n\nРабота описывает AI-агента, который помогает AI надежнее работать в медицинских сценариях.\n\n<b>Что сделали:</b> Исследователи предлагают структуру решения для практического использования и объясняют, как AI может надежнее работать в медицинских сценариях.\n\n<b>Какие проблемы решает:</b> Снижают долю ручной координации, помогают автоматизировать цепочки действий и делают AI полезнее в сложных workflow\n\n<b>Где пригодится:</b> В автоматизации задач, многошаговых workflow и AI-операторах\n\n<b>Рекомендация:</b> имеет смысл смотреть не только на идею агента, но и на качество orchestration, tool use и контроля ошибок\n\n<b>Вывод:</b> Главный вопрос для агентных систем уже не только в автономности, но и в надежном выполнении цепочки действий.\n\n<b>Детали:</b> Wei Zhang и еще 7 | Artificial Intelligence | 14.12.2026\n\n<a href=\"https://arxiv.org/abs/2612.22002v1\">arXiv</a> | <a href=\"https://arxiv.org/pdf/2612.22002v1\">PDF</a>",
+      "published": false,
+      "published_at": null
+    },
+    {
+      "slot": 3,
+      "scheduled_time_iso": "2026-12-15T10:10:00+03:00",
+      "arxiv_id": "2612.22469v1",
+      "title": "QuERA: LLM-Augmented Selective Noise Detection for Cost-Aware Knowledge Graph Quality Assurance",
+      "theme": "языковые модели",
+      "score": 39,
+      "practicality": "high",
+      "post_html": "<b>Языковые модели: поиск информации</b>\n<i>QuERA: LLM-Augmented Selective Noise Detection for Cost-Aware Knowledge Graph Quality Assurance</i>\n\nВ центре статьи систему, который помогает AI лучше искать и отбирать нужную информацию.\n\n<b>Что сделали:</b> В статье собирают прикладную систему под конкретный сценарий и разбирают, как AI может лучше искать и отбирать нужную информацию.\n\n<b>Какие проблемы решает:</b> Снижают трение в работе с текстом, помогают быстрее получать ответы и делают AI полезнее в повседневных задачах\n\n<b>Где пригодится:</b> В чат-ботах, поиске, письме, анализе текста и AI-помощниках\n\n<b>Рекомендация:</b> полезно смотреть, становится ли модель реально полезнее в задачах пользователя, а не только сильнее в benchmark\n\n<b>Вывод:</b> Для обычного пользователя важнее не размер модели, а то, насколько она помогает в конкретной задаче.\n\n<b>Детали:</b> Haji Gul, Piotr Koniusz | Machine Learning, Artificial Intelligence | 14.12.2026\n\n<a href=\"https://arxiv.org/abs/2612.22469v1\">arXiv</a> | <a href=\"https://arxiv.org/pdf/2612.22469v1\">PDF</a>",
+      "published": false,
+      "published_at": null
+    },
+    {
+      "slot": 4,
+      "scheduled_time_iso": "2026-12-15T11:10:00+03:00",
+      "arxiv_id": "2612.22157v1",
+      "title": "COHPB: Blocking Hallucination Propagation via Counterfactual-Guided Attention Interventions in Multimodal Large Language Models",
+      "theme": "multimodal AI",
+      "score": 38,
+      "practicality": "high",
+      "post_html": "<b>Multimodal AI: работа с несколькими типами данных</b>\n<i>COHPB: Blocking Hallucination Propagation via Counterfactual-Guided Attention Interventions in Multimodal Large Language Models</i>\n\nВ центре статьи AI-агента, который помогает AI одновременно работать с несколькими типами данных.\n\n<b>Что сделали:</b> В статье предлагают структуру решения для практического использования и разбирают, как AI может одновременно работать с несколькими типами данных.\n\n<b>Какие проблемы решает:</b> Помогают объединять разные типы данных в одном сценарии и делают AI ближе к реальному способу восприятия информации человеком\n\n<b>Где пригодится:</b> В сервисах, где AI одновременно работает с текстом, изображениями и аудио\n\n<b>Рекомендация:</b> стоит следить, насколько хорошо модель связывает несколько типов данных, а не просто обрабатывает их по отдельности\n\n<b>Вывод:</b> Следующий шаг для multimodal AI — не просто видеть и слышать, а связывать это в полезное действие.\n\n<b>Детали:</b> Juncong Xiang и еще 5 | Artificial Intelligence, Natural Language Processing | 14.12.2026\n\n<a href=\"https://arxiv.org/abs/2612.22157v1\">arXiv</a> | <a href=\"https://arxiv.org/pdf/2612.22157v1\">PDF</a>",
+      "published": false,
+      "published_at": null
+    },
+    {
+      "slot": 5,
+      "scheduled_time_iso": "2026-12-15T12:10:00+03:00",
+      "arxiv_id": "2612.22583v1",
+      "title": "Social Media Analysis in the Transformers Era: Insights and Recommendations from a COVID-19 Case Study on Multilingual Sentiment Analysis",
+      "theme": "рекомендательные AI-системы",
+      "score": 36,
+      "practicality": "high",
+      "post_html": "<b>AI-рекомендации: рекомендации</b>\n<i>Social Media Analysis in the Transformers Era: Insights and Recommendations from a COVID-19 Case Study on Multilingual Sentiment Analysis</i>\n\nВ центре статьи модель, который помогает AI быть полезнее в задачах, связанных со здоровьем.\n\n<b>Что сделали:</b> В статье собирают основу для обучения и сравнения новых систем и разбирают, как AI может быть полезнее в задачах, связанных со здоровьем.\n\n<b>Какие проблемы решает:</b> Помогают лучше подбирать контент, товары или решения и снижают перегрузку выбором\n\n<b>Где пригодится:</b> В лентах, маркетплейсах и персонализированных рекомендациях\n\n<b>Рекомендация:</b> имеет смысл смотреть на качество персонализации и то, не становится ли система слишком навязчивой\n\n<b>Вывод:</b> Хорошие рекомендательные системы ценны тогда, когда помогают выбрать нужное, а не просто удерживают внимание.\n\n<b>Детали:</b> Tristan Naidoo и еще 2 | Natural Language Processing, cs.CY, cs.SI | 14.12.2026\n\n<a href=\"https://arxiv.org/abs/2612.22583v1\">arXiv</a> | <a href=\"https://arxiv.org/pdf/2612.22583v1\">PDF</a>",
+      "published": false,
+      "published_at": null
+    },
+    {
+      "slot": 6,
+      "scheduled_time_iso": "2026-12-15T13:10:00+03:00",
+      "arxiv_id": "2612.22025v1",
+      "title": "Nanbeige4.3-3B: Effective On-Policy Distillation for Strong Compact Agents",
+      "theme": "AI-агенты",
+      "score": 35,
+      "practicality": "high",
+      "post_html": "<b>AI-агент: поиск информации</b>\n<i>Nanbeige4.3-3B: Effective On-Policy Distillation for Strong Compact Agents</i>\n\nВ центре статьи AI-агента, который помогает AI лучше искать и отбирать нужную информацию.\n\n<b>Что сделали:</b> В статье предлагают структуру решения для практического использования и разбирают, как AI может лучше искать и отбирать нужную информацию.\n\n<b>Какие проблемы решает:</b> Снижают долю ручной координации, помогают автоматизировать цепочки действий и делают AI полезнее в сложных workflow\n\n<b>Где пригодится:</b> В автоматизации задач, многошаговых workflow и AI-операторах\n\n<b>Рекомендация:</b> имеет смысл смотреть не только на идею агента, но и на качество orchestration, tool use и контроля ошибок\n\n<b>Вывод:</b> Главный вопрос для агентных систем уже не только в автономности, но и в надежном выполнении цепочки действий.\n\n<b>Детали:</b> Nanbeige Lab и еще 27 | Natural Language Processing, Artificial Intelligence | 14.12.2026\n\n<a href=\"https://arxiv.org/abs/2612.22025v1\">arXiv</a> | <a href=\"https://arxiv.org/pdf/2612.22025v1\">PDF</a>",
+      "published": false,
+      "published_at": null
+    },
+    {
+      "slot": 7,
+      "scheduled_time_iso": "2026-12-15T14:10:00+03:00",
+      "arxiv_id": "2612.22758v1",
+      "title": "Would You Notice? How Users Respond When a Large Language Model Assistant Is Silently Updated",
+      "theme": "AI-ассистенты",
+      "score": 35,
+      "practicality": "high",
+      "post_html": "<b>AI-ассистент: поиск информации</b>\n<i>Would You Notice? How Users Respond When a Large Language Model Assistant Is Silently Updated</i>\n\nРабота описывает AI-ассистента, который помогает AI лучше искать и отбирать нужную информацию.\n\n<b>Что сделали:</b> Исследователи собирают прикладную систему под конкретный сценарий и объясняют, как AI может лучше искать и отбирать нужную информацию.\n\n<b>Какие проблемы решает:</b> Уменьшают число ручных действий, делают помощь AI более последовательной и упрощают выполнение повседневных задач\n\n<b>Где пригодится:</b> В корпоративных помощниках, чат-ботах и рабочих AI-сценариях\n\n<b>Рекомендация:</b> стоит следить за тем, как такие помощники подключают инструменты, работают с памятью и справляются с реальными задачами\n\n<b>Вывод:</b> AI-ассистенты становятся полезнее, когда их проверяют не на демо, а на реальных задачах пользователя.\n\n<b>Детали:</b> Zihan Chen и еще 2 | Human-Computer Interaction, Artificial Intelligence, Natural Language Processing | 14.12.2026\n\n<a href=\"https://arxiv.org/abs/2612.22758v1\">arXiv</a> | <a href=\"https://arxiv.org/pdf/2612.22758v1\">PDF</a>",
+      "published": false,
+      "published_at": null
+    },
+    {
+      "slot": 8,
+      "scheduled_time_iso": "2026-12-15T15:10:00+03:00",
+      "arxiv_id": "2612.22523v1",
+      "title": "Scene by Scene: A Dataset and Novel Multimodal Models for Movie Scene Segmentation",
+      "theme": "multimodal AI",
+      "score": 34,
+      "practicality": "high",
+      "post_html": "<b>Multimodal AI: работа с несколькими типами данных</b>\n<i>Scene by Scene: A Dataset and Novel Multimodal Models for Movie Scene Segmentation</i>\n\nВ центре статьи архитектуру, который помогает AI одновременно работать с несколькими типами данных.\n\n<b>Что сделали:</b> В статье предлагают структуру решения для практического использования и разбирают, как AI может одновременно работать с несколькими типами данных.\n\n<b>Какие проблемы решает:</b> Помогают объединять разные типы данных в одном сценарии и делают AI ближе к реальному способу восприятия информации человеком\n\n<b>Где пригодится:</b> В сервисах, где AI одновременно работает с текстом, изображениями и аудио\n\n<b>Рекомендация:</b> стоит следить, насколько хорошо модель связывает несколько типов данных, а не просто обрабатывает их по отдельности\n\n<b>Вывод:</b> Следующий шаг для multimodal AI — не просто видеть и слышать, а связывать это в полезное действие.\n\n<b>Детали:</b> Manshika Charvi Bissessur и еще 3 | Computer Vision | 14.12.2026\n\n<a href=\"https://arxiv.org/abs/2612.22523v1\">arXiv</a> | <a href=\"https://arxiv.org/pdf/2612.22523v1\">PDF</a>",
+      "published": false,
+      "published_at": null
+    },
+    {
+      "slot": 9,
+      "scheduled_time_iso": "2026-12-15T16:10:00+03:00",
+      "arxiv_id": "2612.22396v1",
+      "title": "HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds",
+      "theme": "AI для видео",
+      "score": 34,
+      "practicality": "high",
+      "post_html": "<b>AI для видео: работа с видео</b>\n<i>HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds</i>\n\nАвторы представили AI-агента, который помогает AI одновременно работать с несколькими типами данных.\n\n<b>Что сделали:</b> Авторы сравнивают подходы и проверяют, что работает лучше и показывают, как AI может одновременно работать с несколькими типами данных.\n\n<b>Какие проблемы решает:</b> Снижают объем ручной работы с видео и делают визуальные AI-инструменты полезнее в реальной задаче\n\n<b>Где пригодится:</b> В видеоредакторах, анализе видео и автоматизации визуального контента\n\n<b>Рекомендация:</b> стоит смотреть на практическую пользу: скорость, качество и управляемость результата\n\n<b>Вывод:</b> AI для видео становится интереснее тогда, когда улучшает не только генерацию, но и реальный рабочий процесс.\n\n<b>Детали:</b> Hao Ai и еще 22 | Computer Vision, Multimedia | 14.12.2026\n\n<a href=\"https://arxiv.org/abs/2612.22396v1\">arXiv</a> | <a href=\"https://arxiv.org/pdf/2612.22396v1\">PDF</a>",
+      "published": false,
+      "published_at": null
+    },
+    {
+      "slot": 10,
+      "scheduled_time_iso": "2026-12-15T17:10:00+03:00",
+      "arxiv_id": "2612.22184v1",
+      "title": "Preserving Data Sovereignty in Federated Chatbot Architectures Using Solid",
+      "theme": "поиск и работа с информацией",
+      "score": 34,
+      "practicality": "high",
+      "post_html": "<b>AI для поиска: поиск и отбор данных</b>\n<i>Preserving Data Sovereignty in Federated Chatbot Architectures Using Solid</i>\n\nВ центре статьи AI-агента, который помогает AI лучше находить нужные данные и контекст.\n\n<b>Что сделали:</b> В статье предлагают структуру решения для практического использования и разбирают, как AI может лучше находить нужные данные и контекст.\n\n<b>Какие проблемы решает:</b> Снижают шум в поиске, помогают быстрее находить нужный контекст и улучшают качество итогового ответа\n\n<b>Где пригодится:</b> В поиске по документам, внутренних базах знаний и исследовательских задачах\n\n<b>Рекомендация:</b> стоит обратить внимание на то, как система ищет контекст, ранжирует результаты и проверяет качество ответа\n\n<b>Вывод:</b> Качество AI все чаще упирается не только в модель, но и в то, как она ищет и использует информацию.\n\n<b>Детали:</b> Vanessa Frohn и еще 2 | Natural Language Processing | 14.12.2026\n\n<a href=\"https://arxiv.org/abs/2612.22184v1\">arXiv</a> | <a href=\"https://arxiv.org/pdf/2612.22184v1\">PDF</a>",
+      "published": false,
+      "published_at": null
+    }
+  ]
 }
