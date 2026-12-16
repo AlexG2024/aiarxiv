@@ -8582,5 +8582,13 @@
     "practicality": "high",
     "published_at": "2026-12-13T22:41:05.077995+03:00",
     "score": 44
+  },
+  {
+    "arxiv_id": "2612.25099v1",
+    "title": "CPGLM: An Agentic Workflow for Drafting Clinical Practice Guidelines with Minimally Important Difference Context",
+    "theme": "AI в медицине",
+    "practicality": "high",
+    "published_at": "2026-12-16T18:44:54.690074+03:00",
+    "score": 49
   }
 ]
