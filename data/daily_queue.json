@@ -1,6 +1,127 @@
 {
   "date": "2026-12-16",
   "timezone": "Europe/Moscow",
-  "status": "empty",
-  "items": []
+  "status": "ready",
+  "items": [
+    {
+      "slot": 1,
+      "scheduled_time_iso": "2026-12-16T08:10:00+03:00",
+      "arxiv_id": "2612.25099v1",
+      "title": "CPGLM: An Agentic Workflow for Drafting Clinical Practice Guidelines with Minimally Important Difference Context",
+      "theme": "AI в медицине",
+      "score": 49,
+      "practicality": "high",
+      "post_html": "<b>AI в медицине: клинические сценарии</b>\n<i>CPGLM: An Agentic Workflow for Drafting Clinical Practice Guidelines with Minimally Important Difference Context</i>\n\nАвторы представили AI-агента, который помогает AI лучше защищаться от уязвимостей и опасных сценариев.\n\n<b>Что сделали:</b> Авторы сравнивают подходы и проверяют, что работает лучше и показывают, как AI может лучше защищаться от уязвимостей и опасных сценариев.\n\n<b>Какие проблемы решает:</b> Помогают быстрее ориентироваться в симптомах, снижать неопределенность на первом этапе и делать health-сервисы понятнее для пользователя\n\n<b>Где пригодится:</b> В health-приложениях, цифровом триаже и медицинских помощниках\n\n<b>Рекомендация:</b> важно воспринимать такие работы как исследование направления, а не как готовую замену врачу или медицинскому совету\n\n<b>Вывод:</b> AI в медицине движется в сторону более понятных и прикладных сценариев, но требует особенно осторожной оценки.\n\n<b>Детали:</b> Xuan Zhong Feng и еще 2 | Artificial Intelligence | 15.12.2026\n\n<a href=\"https://arxiv.org/abs/2612.25099v1\">arXiv</a> | <a href=\"https://arxiv.org/pdf/2612.25099v1\">PDF</a>",
+      "published": false,
+      "published_at": null
+    },
+    {
+      "slot": 2,
+      "scheduled_time_iso": "2026-12-16T09:10:00+03:00",
+      "arxiv_id": "2612.24837v1",
+      "title": "Thinking with Whole Slide Images: Learning to Reason through Interactive Exploration",
+      "theme": "AI для изображений",
+      "score": 42,
+      "practicality": "high",
+      "post_html": "<b>AI для изображений: работа с изображениями</b>\n<i>Thinking with Whole Slide Images: Learning to Reason through Interactive Exploration</i>\n\nРабота описывает AI-агента, который помогает AI одновременно работать с несколькими типами данных.\n\n<b>Что сделали:</b> Исследователи предлагают структуру решения для практического использования и объясняют, как AI может одновременно работать с несколькими типами данных.\n\n<b>Какие проблемы решает:</b> Упрощают создание, анализ и редактирование визуального контента в понятных сценариях\n\n<b>Где пригодится:</b> В генерации, анализе и редактировании изображений\n\n<b>Рекомендация:</b> полезно следить за тем, где модель реально помогает пользователю, а не просто делает красивую демо-генерацию\n\n<b>Вывод:</b> Ценность AI для изображений растет там, где он помогает решать конкретную задачу, а не только впечатляет качеством картинки.\n\n<b>Детали:</b> Jiuhan Zhou и еще 5 | Computer Vision | 15.12.2026\n\n<a href=\"https://arxiv.org/abs/2612.24837v1\">arXiv</a> | <a href=\"https://arxiv.org/pdf/2612.24837v1\">PDF</a>",
+      "published": false,
+      "published_at": null
+    },
+    {
+      "slot": 3,
+      "scheduled_time_iso": "2026-12-16T10:10:00+03:00",
+      "arxiv_id": "2612.24609v1",
+      "title": "Composed Image Retrieval for Cultural Heritage Collections through Query Reformulation with Generative Multimodal Large Language Models",
+      "theme": "multimodal AI",
+      "score": 42,
+      "practicality": "high",
+      "post_html": "<b>Multimodal AI: поиск и отбор данных</b>\n<i>Composed Image Retrieval for Cultural Heritage Collections through Query Reformulation with Generative Multimodal Large Language Models</i>\n\nРабота описывает модель, который помогает AI одновременно работать с несколькими типами данных.\n\n<b>Что сделали:</b> Исследователи сравнивают подходы и проверяют, что работает лучше и объясняют, как AI может одновременно работать с несколькими типами данных.\n\n<b>Какие проблемы решает:</b> Помогают объединять разные типы данных в одном сценарии и делают AI ближе к реальному способу восприятия информации человеком\n\n<b>Где пригодится:</b> В сервисах, где AI одновременно работает с текстом, изображениями и аудио\n\n<b>Рекомендация:</b> стоит следить, насколько хорошо модель связывает несколько типов данных, а не просто обрабатывает их по отдельности\n\n<b>Вывод:</b> Следующий шаг для multimodal AI — не просто видеть и слышать, а связывать это в полезное действие.\n\n<b>Детали:</b> Fan Xu и еще 2 | Information Retrieval, Computer Vision | 15.12.2026\n\n<a href=\"https://arxiv.org/abs/2612.24609v1\">arXiv</a> | <a href=\"https://arxiv.org/pdf/2612.24609v1\">PDF</a>",
+      "published": false,
+      "published_at": null
+    },
+    {
+      "slot": 4,
+      "scheduled_time_iso": "2026-12-16T11:10:00+03:00",
+      "arxiv_id": "2612.24283v1",
+      "title": "Orderbench: A Unified Benchmark for Temporal and Causal Reasoning Across Multimodal, World-Model, and Embodied AI Systems",
+      "theme": "multimodal AI",
+      "score": 40,
+      "practicality": "high",
+      "post_html": "<b>Multimodal AI: работа с несколькими типами данных</b>\n<i>Orderbench: A Unified Benchmark for Temporal and Causal Reasoning Across Multimodal, World-Model, and Embodied AI Systems</i>\n\nАвторы представили фреймворк, который помогает AI одновременно работать с несколькими типами данных.\n\n<b>Что сделали:</b> Авторы предлагают структуру решения для практического использования и показывают, как AI может одновременно работать с несколькими типами данных.\n\n<b>Какие проблемы решает:</b> Помогают объединять разные типы данных в одном сценарии и делают AI ближе к реальному способу восприятия информации человеком\n\n<b>Где пригодится:</b> В сервисах, где AI одновременно работает с текстом, изображениями и аудио\n\n<b>Рекомендация:</b> стоит следить, насколько хорошо модель связывает несколько типов данных, а не просто обрабатывает их по отдельности\n\n<b>Вывод:</b> Следующий шаг для multimodal AI — не просто видеть и слышать, а связывать это в полезное действие.\n\n<b>Детали:</b> Wanfang Yang и еще 7 | Artificial Intelligence | 15.12.2026\n\n<a href=\"https://arxiv.org/abs/2612.24283v1\">arXiv</a> | <a href=\"https://arxiv.org/pdf/2612.24283v1\">PDF</a>",
+      "published": false,
+      "published_at": null
+    },
+    {
+      "slot": 5,
+      "scheduled_time_iso": "2026-12-16T12:10:00+03:00",
+      "arxiv_id": "2612.24852v1",
+      "title": "FIWARE-Based Internet of Robotic Things (IoRT) Platform for Secure, Scalable, and Remote Clinical Monitoring of Neurodegenerative Patients",
+      "theme": "AI в медицине",
+      "score": 38,
+      "practicality": "high",
+      "post_html": "<b>AI в медицине: клинические сценарии</b>\n<i>FIWARE-Based Internet of Robotic Things (IoRT) Platform for Secure, Scalable, and Remote Clinical Monitoring of Neurodegenerative Patients</i>\n\nРабота описывает фреймворк, который помогает AI лучше защищаться от уязвимостей и опасных сценариев.\n\n<b>Что сделали:</b> Исследователи предлагают структуру решения для практического использования и объясняют, как AI может лучше защищаться от уязвимостей и опасных сценариев.\n\n<b>Какие проблемы решает:</b> Помогают быстрее ориентироваться в симптомах, снижать неопределенность на первом этапе и делать health-сервисы понятнее для пользователя\n\n<b>Где пригодится:</b> В health-приложениях, цифровом триаже и медицинских помощниках\n\n<b>Рекомендация:</b> важно воспринимать такие работы как исследование направления, а не как готовую замену врачу или медицинскому совету\n\n<b>Вывод:</b> AI в медицине движется в сторону более понятных и прикладных сценариев, но требует особенно осторожной оценки.\n\n<b>Детали:</b> Ivana Ragusa и еще 8 | Robotics, Artificial Intelligence, Software Engineering | 15.12.2026\n\n<a href=\"https://arxiv.org/abs/2612.24852v1\">arXiv</a> | <a href=\"https://arxiv.org/pdf/2612.24852v1\">PDF</a>",
+      "published": false,
+      "published_at": null
+    },
+    {
+      "slot": 6,
+      "scheduled_time_iso": "2026-12-16T13:10:00+03:00",
+      "arxiv_id": "2612.24873v1",
+      "title": "Memory-Enabled AI Agents Achieve Continual Improvement in Biomedical Science",
+      "theme": "AI в медицине",
+      "score": 38,
+      "practicality": "high",
+      "post_html": "<b>AI в медицине: медицинские сценарии</b>\n<i>Memory-Enabled AI Agents Achieve Continual Improvement in Biomedical Science</i>\n\nРабота описывает AI-агента, который помогает AI аккуратнее работать в медицинских сценариях.\n\n<b>Что сделали:</b> Исследователи сравнивают подходы и проверяют, что работает лучше и объясняют, как AI может аккуратнее работать в медицинских сценариях.\n\n<b>Какие проблемы решает:</b> Помогают быстрее ориентироваться в симптомах, снижать неопределенность на первом этапе и делать health-сервисы понятнее для пользователя\n\n<b>Где пригодится:</b> В health-приложениях, цифровом триаже и медицинских помощниках\n\n<b>Рекомендация:</b> важно воспринимать такие работы как исследование направления, а не как готовую замену врачу или медицинскому совету\n\n<b>Вывод:</b> AI в медицине движется в сторону более понятных и прикладных сценариев, но требует особенно осторожной оценки.\n\n<b>Детали:</b> Chen Jin и еще 25 | Artificial Intelligence | 15.12.2026\n\n<a href=\"https://arxiv.org/abs/2612.24873v1\">arXiv</a> | <a href=\"https://arxiv.org/pdf/2612.24873v1\">PDF</a>",
+      "published": false,
+      "published_at": null
+    },
+    {
+      "slot": 7,
+      "scheduled_time_iso": "2026-12-16T14:10:00+03:00",
+      "arxiv_id": "2612.24761v1",
+      "title": "How Communication Resource Disparities Hinder Cooperation and Coordination among Autonomous LLM Agents",
+      "theme": "AI-агенты",
+      "score": 37,
+      "practicality": "high",
+      "post_html": "<b>AI-агент: поиск информации</b>\n<i>How Communication Resource Disparities Hinder Cooperation and Coordination among Autonomous LLM Agents</i>\n\nВ центре статьи AI-агента, который помогает AI лучше искать и отбирать нужную информацию.\n\n<b>Что сделали:</b> В статье предлагают структуру решения для практического использования и разбирают, как AI может лучше искать и отбирать нужную информацию.\n\n<b>Какие проблемы решает:</b> Снижают долю ручной координации, помогают автоматизировать цепочки действий и делают AI полезнее в сложных workflow\n\n<b>Где пригодится:</b> В автоматизации задач, многошаговых workflow и AI-операторах\n\n<b>Рекомендация:</b> имеет смысл смотреть не только на идею агента, но и на качество orchestration, tool use и контроля ошибок\n\n<b>Вывод:</b> Главный вопрос для агентных систем уже не только в автономности, но и в надежном выполнении цепочки действий.\n\n<b>Детали:</b> Keita Nishimoto | cs.MA, Artificial Intelligence, cs.NI | 15.12.2026\n\n<a href=\"https://arxiv.org/abs/2612.24761v1\">arXiv</a> | <a href=\"https://arxiv.org/pdf/2612.24761v1\">PDF</a>",
+      "published": false,
+      "published_at": null
+    },
+    {
+      "slot": 8,
+      "scheduled_time_iso": "2026-12-16T15:10:00+03:00",
+      "arxiv_id": "2612.24030v1",
+      "title": "HAVE: A Hierarchical and Fine-Grained Evaluation Framework for Text-to-Audio-Visual Generation",
+      "theme": "multimodal AI",
+      "score": 37,
+      "practicality": "high",
+      "post_html": "<b>Multimodal AI: работа со звуком и изображением</b>\n<i>HAVE: A Hierarchical and Fine-Grained Evaluation Framework for Text-to-Audio-Visual Generation</i>\n\nРабота описывает AI-агента, который помогает AI одновременно понимать звук и изображение.\n\n<b>Что сделали:</b> Исследователи предлагают структуру решения для практического использования и объясняют, как AI может одновременно понимать звук и изображение.\n\n<b>Какие проблемы решает:</b> Помогают объединять разные типы данных в одном сценарии и делают AI ближе к реальному способу восприятия информации человеком\n\n<b>Где пригодится:</b> В сервисах, где AI одновременно работает с текстом, изображениями и аудио\n\n<b>Рекомендация:</b> стоит следить, насколько хорошо модель связывает несколько типов данных, а не просто обрабатывает их по отдельности\n\n<b>Вывод:</b> Следующий шаг для multimodal AI — не просто видеть и слышать, а связывать это в полезное действие.\n\n<b>Детали:</b> Chunnan Shang и еще 11 | Computer Vision | 15.12.2026\n\n<a href=\"https://arxiv.org/abs/2612.24030v1\">arXiv</a> | <a href=\"https://arxiv.org/pdf/2612.24030v1\">PDF</a>",
+      "published": false,
+      "published_at": null
+    },
+    {
+      "slot": 9,
+      "scheduled_time_iso": "2026-12-16T16:10:00+03:00",
+      "arxiv_id": "2612.24210v1",
+      "title": "Towards Continually Adaptable and Physically Grounded Motion Agents for Extended Reality",
+      "theme": "AI-агенты",
+      "score": 36,
+      "practicality": "high",
+      "post_html": "<b>AI-агент: работа с несколькими типами данных</b>\n<i>Towards Continually Adaptable and Physically Grounded Motion Agents for Extended Reality</i>\n\nРабота описывает AI-агента, который помогает AI одновременно работать с несколькими типами данных.\n\n<b>Что сделали:</b> Исследователи предлагают структуру решения для практического использования и объясняют, как AI может одновременно работать с несколькими типами данных.\n\n<b>Какие проблемы решает:</b> Снижают долю ручной координации, помогают автоматизировать цепочки действий и делают AI полезнее в сложных workflow\n\n<b>Где пригодится:</b> В автоматизации задач, многошаговых workflow и AI-операторах\n\n<b>Рекомендация:</b> имеет смысл смотреть не только на идею агента, но и на качество orchestration, tool use и контроля ошибок\n\n<b>Вывод:</b> Главный вопрос для агентных систем уже не только в автономности, но и в надежном выполнении цепочки действий.\n\n<b>Детали:</b> Gabriele Bleser-Taetz и еще 4 | Robotics, Artificial Intelligence | 15.12.2026\n\n<a href=\"https://arxiv.org/abs/2612.24210v1\">arXiv</a> | <a href=\"https://arxiv.org/pdf/2612.24210v1\">PDF</a>",
+      "published": false,
+      "published_at": null
+    },
+    {
+      "slot": 10,
+      "scheduled_time_iso": "2026-12-16T17:10:00+03:00",
+      "arxiv_id": "2612.24920v1",
+      "title": "When Vision Needs a Second Look: Tool-Augmented Iterative Perception for Earth Observation",
+      "theme": "AI в медицине",
+      "score": 36,
+      "practicality": "high",
+      "post_html": "<b>AI в медицине: здоровье</b>\n<i>When Vision Needs a Second Look: Tool-Augmented Iterative Perception for Earth Observation</i>\n\nВ центре статьи AI-агента, который помогает AI быть полезнее в задачах, связанных со здоровьем.\n\n<b>Что сделали:</b> В статье предлагают структуру решения для практического использования и разбирают, как AI может быть полезнее в задачах, связанных со здоровьем.\n\n<b>Какие проблемы решает:</b> Помогают быстрее ориентироваться в симптомах, снижать неопределенность на первом этапе и делать health-сервисы понятнее для пользователя\n\n<b>Где пригодится:</b> В health-приложениях, цифровом триаже и медицинских помощниках\n\n<b>Рекомендация:</b> важно воспринимать такие работы как исследование направления, а не как готовую замену врачу или медицинскому совету\n\n<b>Вывод:</b> AI в медицине движется в сторону более понятных и прикладных сценариев, но требует особенно осторожной оценки.\n\n<b>Детали:</b> Atul Dev и еще 2 | Computer Vision, Artificial Intelligence | 15.12.2026\n\n<a href=\"https://arxiv.org/abs/2612.24920v1\">arXiv</a> | <a href=\"https://arxiv.org/pdf/2612.24920v1\">PDF</a>",
+      "published": false,
+      "published_at": null
+    }
+  ]
 }
