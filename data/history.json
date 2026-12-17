@@ -8598,5 +8598,13 @@
     "practicality": "high",
     "published_at": "2026-12-17T14:25:13.499612+03:00",
     "score": 42
+  },
+  {
+    "arxiv_id": "2612.24609v1",
+    "title": "Composed Image Retrieval for Cultural Heritage Collections through Query Reformulation with Generative Multimodal Large Language Models",
+    "theme": "multimodal AI",
+    "practicality": "high",
+    "published_at": "2026-12-17T20:16:27.428637+03:00",
+    "score": 42
   }
 ]
