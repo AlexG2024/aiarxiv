@@ -8590,5 +8590,13 @@
     "practicality": "high",
     "published_at": "2026-12-16T18:44:54.690074+03:00",
     "score": 49
+  },
+  {
+    "arxiv_id": "2612.24837v1",
+    "title": "Thinking with Whole Slide Images: Learning to Reason through Interactive Exploration",
+    "theme": "AI для изображений",
+    "practicality": "high",
+    "published_at": "2026-12-17T14:25:13.499612+03:00",
+    "score": 42
   }
 ]
