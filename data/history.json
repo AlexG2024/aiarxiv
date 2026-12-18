@@ -8606,5 +8606,13 @@
     "practicality": "high",
     "published_at": "2026-12-17T20:16:27.428637+03:00",
     "score": 42
+  },
+  {
+    "arxiv_id": "2612.26190v1",
+    "title": "VideoFoundry: A Self-Evolving Agentic Data Engine for Scalable Video Collection and Annotation",
+    "theme": "AI для видео",
+    "practicality": "high",
+    "published_at": "2026-12-18T13:55:08.923813+03:00",
+    "score": 48
   }
 ]
