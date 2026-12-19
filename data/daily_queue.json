@@ -1,59 +1,11 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "timezone": "Europe/Moscow",
   "status": "ready",
   "items": [
     {
       "slot": 1,
-      "scheduled_time_iso": "2026-12-19T08:10:00+03:00",
-      "arxiv_id": "2612.29160v1",
-      "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
-      "theme": "AI-ассистенты",
-      "score": 47,
-      "practicality": "high",
-      "post_html": "<b>AI-ассистент: поиск информации</b>\n<i>ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices</i>\n\nРабота описывает AI-ассистента, который помогает AI лучше искать и отбирать нужную информацию.\n\n<b>Что сделали:</b> Исследователи собирают прикладную систему под конкретный сценарий и объясняют, как AI может лучше искать и отбирать нужную информацию.\n\n<b>Какие проблемы решает:</b> Уменьшают число ручных действий, делают помощь AI более последовательной и упрощают выполнение повседневных задач\n\n<b>Где пригодится:</b> В корпоративных помощниках, чат-ботах и рабочих AI-сценариях\n\n<b>Рекомендация:</b> стоит следить за тем, как такие помощники подключают инструменты, работают с памятью и справляются с реальными задачами\n\n<b>Вывод:</b> AI-ассистенты становятся полезнее, когда их проверяют не на демо, а на реальных задачах пользователя.\n\n<b>Детали:</b> Zhixuan Liu и еще 9 | Artificial Intelligence | 17.12.2026\n\n<a href=\"https://arxiv.org/abs/2612.29160v1\">arXiv</a> | <a href=\"https://arxiv.org/pdf/2612.29160v1\">PDF</a>",
-      "published": true,
-      "published_at": "2026-12-19T13:26:36.850864+03:00"
-    },
-    {
-      "slot": 2,
-      "scheduled_time_iso": "2026-12-19T09:10:00+03:00",
-      "arxiv_id": "2612.28533v1",
-      "title": "A Benchmarking and Evaluation Framework for Measuring the Performance of Large Language Models in Open-Ended Medical Question Answering",
-      "theme": "AI в медицине",
-      "score": 43,
-      "practicality": "high",
-      "post_html": "<b>AI в медицине: медицинские сценарии</b>\n<i>A Benchmarking and Evaluation Framework for Measuring the Performance of Large Language Models in Open-Ended Medical Question Answering</i>\n\nРабота описывает фреймворк, который помогает AI работать надежнее и безопаснее в реальных сценариях.\n\n<b>Что сделали:</b> Исследователи предлагают структуру решения для практического использования и объясняют, как AI может работать надежнее и безопаснее в реальных сценариях.\n\n<b>Какие проблемы решает:</b> Помогают быстрее ориентироваться в симптомах, снижать неопределенность на первом этапе и делать health-сервисы понятнее для пользователя\n\n<b>Где пригодится:</b> В health-приложениях, цифровом триаже и медицинских помощниках\n\n<b>Рекомендация:</b> важно воспринимать такие работы как исследование направления, а не как готовую замену врачу или медицинскому совету\n\n<b>Вывод:</b> AI в медицине движется в сторону более понятных и прикладных сценариев, но требует особенно осторожной оценки.\n\n<b>Детали:</b> Ella Zarandi и еще 3 | Natural Language Processing, Artificial Intelligence | 17.12.2026\n\n<a href=\"https://arxiv.org/abs/2612.28533v1\">arXiv</a> | <a href=\"https://arxiv.org/pdf/2612.28533v1\">PDF</a>",
-      "published": true,
-      "published_at": "2026-12-19T18:32:08.440422+03:00"
-    },
-    {
-      "slot": 3,
-      "scheduled_time_iso": "2026-12-19T10:10:00+03:00",
-      "arxiv_id": "2612.29183v1",
-      "title": "EarthDataBench: Benchmarking LLM Agents for Long-Horizon Scientific Data Production",
-      "theme": "AI-агенты",
-      "score": 38,
-      "practicality": "high",
-      "post_html": "<b>AI-агент: сравнение подходов</b>\n<i>EarthDataBench: Benchmarking LLM Agents for Long-Horizon Scientific Data Production</i>\n\nВ центре статьи AI-агента, который помогает AI лучше искать и отбирать нужную информацию.\n\n<b>Что сделали:</b> В статье сравнивают подходы и проверяют, что работает лучше и разбирают, как AI может лучше искать и отбирать нужную информацию.\n\n<b>Какие проблемы решает:</b> Снижают долю ручной координации, помогают автоматизировать цепочки действий и делают AI полезнее в сложных workflow\n\n<b>Где пригодится:</b> В автоматизации задач, многошаговых workflow и AI-операторах\n\n<b>Рекомендация:</b> имеет смысл смотреть не только на идею агента, но и на качество orchestration, tool use и контроля ошибок\n\n<b>Вывод:</b> Главный вопрос для агентных систем уже не только в автономности, но и в надежном выполнении цепочки действий.\n\n<b>Детали:</b> Hao Chen и еще 8 | Computer Vision, physics.geo-ph | 17.12.2026\n\n<a href=\"https://arxiv.org/abs/2612.29183v1\">arXiv</a> | <a href=\"https://arxiv.org/pdf/2612.29183v1\">PDF</a>",
-      "published": true,
-      "published_at": "2026-12-19T22:15:50.714265+03:00"
-    },
-    {
-      "slot": 4,
-      "scheduled_time_iso": "2026-12-19T11:10:00+03:00",
-      "arxiv_id": "2612.29424v1",
-      "title": "FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation",
-      "theme": "AI для видео",
-      "score": 36,
-      "practicality": "high",
-      "post_html": "<b>AI для видео: работа с видео</b>\n<i>FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation</i>\n\nРабота описывает AI-агента, который помогает AI одновременно работать с несколькими типами данных.\n\n<b>Что сделали:</b> Исследователи собирают прикладную систему под конкретный сценарий и объясняют, как AI может одновременно работать с несколькими типами данных.\n\n<b>Какие проблемы решает:</b> Снижают объем ручной работы с видео и делают визуальные AI-инструменты полезнее в реальной задаче\n\n<b>Где пригодится:</b> В видеоредакторах, анализе видео и автоматизации визуального контента\n\n<b>Рекомендация:</b> стоит смотреть на практическую пользу: скорость, качество и управляемость результата\n\n<b>Вывод:</b> AI для видео становится интереснее тогда, когда улучшает не только генерацию, но и реальный рабочий процесс.\n\n<b>Детали:</b> Qingle Liu и еще 22 | Artificial Intelligence | 17.12.2026\n\n<a href=\"https://arxiv.org/abs/2612.29424v1\">arXiv</a> | <a href=\"https://arxiv.org/pdf/2612.29424v1\">PDF</a>",
-      "published": true,
-      "published_at": "2026-12-19T23:48:29.777415+03:00"
-    },
-    {
-      "slot": 5,
-      "scheduled_time_iso": "2026-12-19T12:10:00+03:00",
+      "scheduled_time_iso": "2026-12-20T08:10:00+03:00",
       "arxiv_id": "2612.29081v1",
       "title": "From Relevance to Decision Value: Low-Overhead Trajectory-Grounded Memory Valuation and Selection for LLM Agents",
       "theme": "AI-агенты",
@@ -64,8 +16,8 @@
       "published_at": null
     },
     {
-      "slot": 6,
-      "scheduled_time_iso": "2026-12-19T13:10:00+03:00",
+      "slot": 2,
+      "scheduled_time_iso": "2026-12-20T09:10:00+03:00",
       "arxiv_id": "2612.29038v1",
       "title": "daVinci-Searcher: Eliciting Deep Research Capabilities Data Efficiently",
       "theme": "поиск и работа с информацией",
@@ -76,8 +28,8 @@
       "published_at": null
     },
     {
-      "slot": 7,
-      "scheduled_time_iso": "2026-12-19T14:10:00+03:00",
+      "slot": 3,
+      "scheduled_time_iso": "2026-12-20T10:10:00+03:00",
       "arxiv_id": "2612.28948v1",
       "title": "Omni-PsyBench: Benchmarking Counseling Competence of Text and Speech Language Models over Multi-Session Counseling",
       "theme": "языковые модели",
@@ -88,8 +40,8 @@
       "published_at": null
     },
     {
-      "slot": 8,
-      "scheduled_time_iso": "2026-12-19T15:10:00+03:00",
+      "slot": 4,
+      "scheduled_time_iso": "2026-12-20T11:10:00+03:00",
       "arxiv_id": "2612.29118v1",
       "title": "Quantifying Modality Contribution in Continuous User Memory",
       "theme": "multimodal AI",
@@ -100,8 +52,8 @@
       "published_at": null
     },
     {
-      "slot": 9,
-      "scheduled_time_iso": "2026-12-19T16:10:00+03:00",
+      "slot": 5,
+      "scheduled_time_iso": "2026-12-20T12:10:00+03:00",
       "arxiv_id": "2612.29005v1",
       "title": "Agentic Behavioral Perception with SubtleLens: Evolving Harnesses for Nonverbal Shifts in Dyadic Interaction",
       "theme": "AI-агенты",
@@ -112,14 +64,62 @@
       "published_at": null
     },
     {
-      "slot": 10,
-      "scheduled_time_iso": "2026-12-19T17:10:00+03:00",
+      "slot": 6,
+      "scheduled_time_iso": "2026-12-20T13:10:00+03:00",
       "arxiv_id": "2612.29127v1",
       "title": "Artificial intelligence assistant versus manual search of national and local clinical guidelines by doctors (Clinical Arena): randomised crossover study",
       "theme": "AI в медицине",
       "score": 33,
       "practicality": "high",
       "post_html": "<b>AI в медицине: клинические сценарии</b>\n<i>Artificial intelligence assistant versus manual search of national and local clinical guidelines by doctors (Clinical Arena): randomised crossover study</i>\n\nРабота описывает AI-ассистента, который помогает AI работать надежнее и безопаснее в реальных сценариях.\n\n<b>Что сделали:</b> Исследователи сравнивают подходы и проверяют, что работает лучше и объясняют, как AI может работать надежнее и безопаснее в реальных сценариях.\n\n<b>Какие проблемы решает:</b> Помогают быстрее ориентироваться в симптомах, снижать неопределенность на первом этапе и делать health-сервисы понятнее для пользователя\n\n<b>Где пригодится:</b> В health-приложениях, цифровом триаже и медицинских помощниках\n\n<b>Рекомендация:</b> важно воспринимать такие работы как исследование направления, а не как готовую замену врачу или медицинскому совету\n\n<b>Вывод:</b> AI в медицине движется в сторону более понятных и прикладных сценариев, но требует особенно осторожной оценки.\n\n<b>Детали:</b> Samuel Thio и еще 13 | Natural Language Processing, Artificial Intelligence, Human-Computer Interaction | 17.12.2026\n\n<a href=\"https://arxiv.org/abs/2612.29127v1\">arXiv</a> | <a href=\"https://arxiv.org/pdf/2612.29127v1\">PDF</a>",
+      "published": false,
+      "published_at": null
+    },
+    {
+      "slot": 7,
+      "scheduled_time_iso": "2026-12-20T14:10:00+03:00",
+      "arxiv_id": "2612.29307v1",
+      "title": "Unveiling Depression on Social Media: Active Learning with Human-in-the-Loop Labeling for Mental Health Data Annotation and Analysis",
+      "theme": "AI в медицине",
+      "score": 32,
+      "practicality": "high",
+      "post_html": "<b>AI в медицине: здоровье</b>\n<i>Unveiling Depression on Social Media: Active Learning with Human-in-the-Loop Labeling for Mental Health Data Annotation and Analysis</i>\n\nРабота описывает модель, который помогает AI лучше разбирать симптомы и помогать в первичной оценке состояния.\n\n<b>Что сделали:</b> Исследователи собирают основу для обучения и сравнения новых систем и объясняют, как AI может лучше разбирать симптомы и помогать в первичной оценке состояния.\n\n<b>Какие проблемы решает:</b> Помогают быстрее ориентироваться в симптомах, снижать неопределенность на первом этапе и делать health-сервисы понятнее для пользователя\n\n<b>Где пригодится:</b> В health-приложениях, цифровом триаже и медицинских помощниках\n\n<b>Рекомендация:</b> важно воспринимать такие работы как исследование направления, а не как готовую замену врачу или медицинскому совету\n\n<b>Вывод:</b> AI в медицине движется в сторону более понятных и прикладных сценариев, но требует особенно осторожной оценки.\n\n<b>Детали:</b> Mohsinul Kabir и еще 6 | Natural Language Processing, cs.CY | 17.12.2026\n\n<a href=\"https://arxiv.org/abs/2612.29307v1\">arXiv</a> | <a href=\"https://arxiv.org/pdf/2612.29307v1\">PDF</a>",
+      "published": false,
+      "published_at": null
+    },
+    {
+      "slot": 8,
+      "scheduled_time_iso": "2026-12-20T15:10:00+03:00",
+      "arxiv_id": "2612.28614v1",
+      "title": "Substrate Before Synthesis: Facts, Abstractions, Perspectives, and Goals as a Provenance-Typed Memory for Agent Continuity",
+      "theme": "AI-агенты",
+      "score": 32,
+      "practicality": "high",
+      "post_html": "<b>AI-агент: поиск информации</b>\n<i>Substrate Before Synthesis: Facts, Abstractions, Perspectives, and Goals as a Provenance-Typed Memory for Agent Continuity</i>\n\nРабота описывает AI-агента, который помогает AI лучше искать и отбирать нужную информацию.\n\n<b>Что сделали:</b> Исследователи сравнивают подходы и проверяют, что работает лучше и объясняют, как AI может лучше искать и отбирать нужную информацию.\n\n<b>Какие проблемы решает:</b> Снижают долю ручной координации, помогают автоматизировать цепочки действий и делают AI полезнее в сложных workflow\n\n<b>Где пригодится:</b> В автоматизации задач, многошаговых workflow и AI-операторах\n\n<b>Рекомендация:</b> имеет смысл смотреть не только на идею агента, но и на качество orchestration, tool use и контроля ошибок\n\n<b>Вывод:</b> Главный вопрос для агентных систем уже не только в автономности, но и в надежном выполнении цепочки действий.\n\n<b>Детали:</b> Heinrich von Helmolt | Artificial Intelligence, Natural Language Processing | 17.12.2026\n\n<a href=\"https://arxiv.org/abs/2612.28614v1\">arXiv</a> | <a href=\"https://arxiv.org/pdf/2612.28614v1\">PDF</a>",
+      "published": false,
+      "published_at": null
+    },
+    {
+      "slot": 9,
+      "scheduled_time_iso": "2026-12-20T16:10:00+03:00",
+      "arxiv_id": "2612.28566v1",
+      "title": "Few-Shot Transductive Retrieval for Robust MRI Quality Checks",
+      "theme": "поиск и работа с информацией",
+      "score": 32,
+      "practicality": "high",
+      "post_html": "<b>AI для поиска: поиск и отбор данных</b>\n<i>Few-Shot Transductive Retrieval for Robust MRI Quality Checks</i>\n\nРабота описывает фреймворк, который помогает AI аккуратнее работать в медицинских сценариях.\n\n<b>Что сделали:</b> Исследователи предлагают структуру решения для практического использования и объясняют, как AI может аккуратнее работать в медицинских сценариях.\n\n<b>Какие проблемы решает:</b> Снижают шум в поиске, помогают быстрее находить нужный контекст и улучшают качество итогового ответа\n\n<b>Где пригодится:</b> В поиске по документам, внутренних базах знаний и исследовательских задачах\n\n<b>Рекомендация:</b> стоит обратить внимание на то, как система ищет контекст, ранжирует результаты и проверяет качество ответа\n\n<b>Вывод:</b> Качество AI все чаще упирается не только в модель, но и в то, как она ищет и использует информацию.\n\n<b>Детали:</b> Krisztian Koos и еще 8 | Computer Vision | 17.12.2026\n\n<a href=\"https://arxiv.org/abs/2612.28566v1\">arXiv</a> | <a href=\"https://arxiv.org/pdf/2612.28566v1\">PDF</a>",
+      "published": false,
+      "published_at": null
+    },
+    {
+      "slot": 10,
+      "scheduled_time_iso": "2026-12-20T17:10:00+03:00",
+      "arxiv_id": "2612.29210v1",
+      "title": "TriLoupe: A Self-Evolving Multimodal Reasoning Agent for Hierarchical Taxonomic Identification and Discovery",
+      "theme": "multimodal AI",
+      "score": 32,
+      "practicality": "high",
+      "post_html": "<b>Multimodal AI: работа с несколькими типами данных</b>\n<i>TriLoupe: A Self-Evolving Multimodal Reasoning Agent for Hierarchical Taxonomic Identification and Discovery</i>\n\nВ центре статьи AI-агента, который помогает AI одновременно работать с несколькими типами данных.\n\n<b>Что сделали:</b> В статье сравнивают подходы и проверяют, что работает лучше и разбирают, как AI может одновременно работать с несколькими типами данных.\n\n<b>Какие проблемы решает:</b> Помогают объединять разные типы данных в одном сценарии и делают AI ближе к реальному способу восприятия информации человеком\n\n<b>Где пригодится:</b> В сервисах, где AI одновременно работает с текстом, изображениями и аудио\n\n<b>Рекомендация:</b> стоит следить, насколько хорошо модель связывает несколько типов данных, а не просто обрабатывает их по отдельности\n\n<b>Вывод:</b> Следующий шаг для multimodal AI — не просто видеть и слышать, а связывать это в полезное действие.\n\n<b>Детали:</b> Jiawei Wang и еще 10 | Artificial Intelligence, Computer Vision, Information Retrieval | 17.12.2026\n\n<a href=\"https://arxiv.org/abs/2612.29210v1\">arXiv</a> | <a href=\"https://arxiv.org/pdf/2612.29210v1\">PDF</a>",
       "published": false,
       "published_at": null
     }
