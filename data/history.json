@@ -8638,5 +8638,13 @@
     "practicality": "high",
     "published_at": "2026-12-19T13:26:36.850864+03:00",
     "score": 47
+  },
+  {
+    "arxiv_id": "2612.28533v1",
+    "title": "A Benchmarking and Evaluation Framework for Measuring the Performance of Large Language Models in Open-Ended Medical Question Answering",
+    "theme": "AI в медицине",
+    "practicality": "high",
+    "published_at": "2026-12-19T18:32:08.440422+03:00",
+    "score": 43
   }
 ]
