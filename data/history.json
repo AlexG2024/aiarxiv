@@ -8646,5 +8646,13 @@
     "practicality": "high",
     "published_at": "2026-12-19T18:32:08.440422+03:00",
     "score": 43
+  },
+  {
+    "arxiv_id": "2612.29183v1",
+    "title": "EarthDataBench: Benchmarking LLM Agents for Long-Horizon Scientific Data Production",
+    "theme": "AI-агенты",
+    "practicality": "high",
+    "published_at": "2026-12-19T22:15:50.714265+03:00",
+    "score": 38
   }
 ]
