@@ -8654,5 +8654,13 @@
     "practicality": "high",
     "published_at": "2026-12-19T22:15:50.714265+03:00",
     "score": 38
+  },
+  {
+    "arxiv_id": "2612.29424v1",
+    "title": "FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation",
+    "theme": "AI для видео",
+    "practicality": "high",
+    "published_at": "2026-12-19T23:48:29.777415+03:00",
+    "score": 36
   }
 ]
