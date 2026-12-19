@@ -8630,5 +8630,13 @@
     "practicality": "high",
     "published_at": "2026-12-18T23:46:29.403774+03:00",
     "score": 42
+  },
+  {
+    "arxiv_id": "2612.29160v1",
+    "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
+    "theme": "AI-ассистенты",
+    "practicality": "high",
+    "published_at": "2026-12-19T13:26:36.850864+03:00",
+    "score": 47
   }
 ]
