@@ -8670,5 +8670,13 @@
     "practicality": "high",
     "published_at": "2026-12-20T13:32:26.828144+03:00",
     "score": 35
+  },
+  {
+    "arxiv_id": "2612.29038v1",
+    "title": "daVinci-Searcher: Eliciting Deep Research Capabilities Data Efficiently",
+    "theme": "поиск и работа с информацией",
+    "practicality": "high",
+    "published_at": "2026-12-20T18:48:09.518145+03:00",
+    "score": 34
   }
 ]
