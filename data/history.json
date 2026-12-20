@@ -8662,5 +8662,13 @@
     "practicality": "high",
     "published_at": "2026-12-19T23:48:29.777415+03:00",
     "score": 36
+  },
+  {
+    "arxiv_id": "2612.29081v1",
+    "title": "From Relevance to Decision Value: Low-Overhead Trajectory-Grounded Memory Valuation and Selection for LLM Agents",
+    "theme": "AI-агенты",
+    "practicality": "high",
+    "published_at": "2026-12-20T13:32:26.828144+03:00",
+    "score": 35
   }
 ]
