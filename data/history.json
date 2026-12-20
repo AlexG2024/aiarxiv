@@ -8678,5 +8678,13 @@
     "practicality": "high",
     "published_at": "2026-12-20T18:48:09.518145+03:00",
     "score": 34
+  },
+  {
+    "arxiv_id": "2612.28948v1",
+    "title": "Omni-PsyBench: Benchmarking Counseling Competence of Text and Speech Language Models over Multi-Session Counseling",
+    "theme": "языковые модели",
+    "practicality": "high",
+    "published_at": "2026-12-20T22:37:58.071741+03:00",
+    "score": 34
   }
 ]
