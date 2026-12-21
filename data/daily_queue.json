@@ -1,59 +1,11 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "timezone": "Europe/Moscow",
   "status": "ready",
   "items": [
     {
       "slot": 1,
-      "scheduled_time_iso": "2026-12-20T08:10:00+03:00",
-      "arxiv_id": "2612.29081v1",
-      "title": "From Relevance to Decision Value: Low-Overhead Trajectory-Grounded Memory Valuation and Selection for LLM Agents",
-      "theme": "AI-агенты",
-      "score": 35,
-      "practicality": "high",
-      "post_html": "<b>AI-агент: практическое применение</b>\n<i>From Relevance to Decision Value: Low-Overhead Trajectory-Grounded Memory Valuation and Selection for LLM Agents</i>\n\nВ центре статьи AI-агента, который помогает AI самостоятельнее выполнять цепочки действий.\n\n<b>Что сделали:</b> В статье сравнивают подходы и проверяют, что работает лучше и разбирают, как AI может самостоятельнее выполнять цепочки действий.\n\n<b>Какие проблемы решает:</b> Снижают долю ручной координации, помогают автоматизировать цепочки действий и делают AI полезнее в сложных workflow\n\n<b>Где пригодится:</b> В автоматизации задач, многошаговых workflow и AI-операторах\n\n<b>Рекомендация:</b> имеет смысл смотреть не только на идею агента, но и на качество orchestration, tool use и контроля ошибок\n\n<b>Вывод:</b> Главный вопрос для агентных систем уже не только в автономности, но и в надежном выполнении цепочки действий.\n\n<b>Детали:</b> Hao Zhou и еще 6 | Artificial Intelligence | 17.12.2026\n\n<a href=\"https://arxiv.org/abs/2612.29081v1\">arXiv</a> | <a href=\"https://arxiv.org/pdf/2612.29081v1\">PDF</a>",
-      "published": true,
-      "published_at": "2026-12-20T13:32:26.828144+03:00"
-    },
-    {
-      "slot": 2,
-      "scheduled_time_iso": "2026-12-20T09:10:00+03:00",
-      "arxiv_id": "2612.29038v1",
-      "title": "daVinci-Searcher: Eliciting Deep Research Capabilities Data Efficiently",
-      "theme": "поиск и работа с информацией",
-      "score": 34,
-      "practicality": "high",
-      "post_html": "<b>AI для поиска: поиск информации</b>\n<i>daVinci-Searcher: Eliciting Deep Research Capabilities Data Efficiently</i>\n\nАвторы представили AI-ассистента, который помогает AI лучше искать и отбирать нужную информацию.\n\n<b>Что сделали:</b> Авторы собирают прикладную систему под конкретный сценарий и показывают, как AI может лучше искать и отбирать нужную информацию.\n\n<b>Какие проблемы решает:</b> Снижают шум в поиске, помогают быстрее находить нужный контекст и улучшают качество итогового ответа\n\n<b>Где пригодится:</b> В поиске по документам, внутренних базах знаний и исследовательских задачах\n\n<b>Рекомендация:</b> стоит обратить внимание на то, как система ищет контекст, ранжирует результаты и проверяет качество ответа\n\n<b>Вывод:</b> Качество AI все чаще упирается не только в модель, но и в то, как она ищет и использует информацию.\n\n<b>Детали:</b> Yikun Wang и еще 5 | Natural Language Processing | 17.12.2026\n\n<a href=\"https://arxiv.org/abs/2612.29038v1\">arXiv</a> | <a href=\"https://arxiv.org/pdf/2612.29038v1\">PDF</a>",
-      "published": true,
-      "published_at": "2026-12-20T18:48:09.518145+03:00"
-    },
-    {
-      "slot": 3,
-      "scheduled_time_iso": "2026-12-20T10:10:00+03:00",
-      "arxiv_id": "2612.28948v1",
-      "title": "Omni-PsyBench: Benchmarking Counseling Competence of Text and Speech Language Models over Multi-Session Counseling",
-      "theme": "языковые модели",
-      "score": 34,
-      "practicality": "high",
-      "post_html": "<b>Языковые модели: сравнение подходов</b>\n<i>Omni-PsyBench: Benchmarking Counseling Competence of Text and Speech Language Models over Multi-Session Counseling</i>\n\nАвторы представили фреймворк, который помогает AI работать надежнее и безопаснее в реальных сценариях.\n\n<b>Что сделали:</b> Авторы предлагают структуру решения для практического использования и показывают, как AI может работать надежнее и безопаснее в реальных сценариях.\n\n<b>Какие проблемы решает:</b> Снижают трение в работе с текстом, помогают быстрее получать ответы и делают AI полезнее в повседневных задачах\n\n<b>Где пригодится:</b> В чат-ботах, поиске, письме, анализе текста и AI-помощниках\n\n<b>Рекомендация:</b> полезно смотреть, становится ли модель реально полезнее в задачах пользователя, а не только сильнее в benchmark\n\n<b>Вывод:</b> Для обычного пользователя важнее не размер модели, а то, насколько она помогает в конкретной задаче.\n\n<b>Детали:</b> Shihao Xu и еще 12 | Artificial Intelligence, Human-Computer Interaction | 17.12.2026\n\n<a href=\"https://arxiv.org/abs/2612.28948v1\">arXiv</a> | <a href=\"https://arxiv.org/pdf/2612.28948v1\">PDF</a>",
-      "published": true,
-      "published_at": "2026-12-20T22:37:58.071741+03:00"
-    },
-    {
-      "slot": 4,
-      "scheduled_time_iso": "2026-12-20T11:10:00+03:00",
-      "arxiv_id": "2612.29118v1",
-      "title": "Quantifying Modality Contribution in Continuous User Memory",
-      "theme": "multimodal AI",
-      "score": 33,
-      "practicality": "high",
-      "post_html": "<b>Multimodal AI: поиск и отбор данных</b>\n<i>Quantifying Modality Contribution in Continuous User Memory</i>\n\nРабота описывает AI-агента, который помогает AI одновременно работать с несколькими типами данных.\n\n<b>Что сделали:</b> Исследователи собирают прикладную систему под конкретный сценарий и объясняют, как AI может одновременно работать с несколькими типами данных.\n\n<b>Какие проблемы решает:</b> Помогают объединять разные типы данных в одном сценарии и делают AI ближе к реальному способу восприятия информации человеком\n\n<b>Где пригодится:</b> В сервисах, где AI одновременно работает с текстом, изображениями и аудио\n\n<b>Рекомендация:</b> стоит следить, насколько хорошо модель связывает несколько типов данных, а не просто обрабатывает их по отдельности\n\n<b>Вывод:</b> Следующий шаг для multimodal AI — не просто видеть и слышать, а связывать это в полезное действие.\n\n<b>Детали:</b> Yurii Laba и еще 4 | Artificial Intelligence, Natural Language Processing, Human-Computer Interaction | 17.12.2026\n\n<a href=\"https://arxiv.org/abs/2612.29118v1\">arXiv</a> | <a href=\"https://arxiv.org/pdf/2612.29118v1\">PDF</a>",
-      "published": true,
-      "published_at": "2026-12-20T23:59:59.601935+03:00"
-    },
-    {
-      "slot": 5,
-      "scheduled_time_iso": "2026-12-20T12:10:00+03:00",
+      "scheduled_time_iso": "2026-12-21T08:10:00+03:00",
       "arxiv_id": "2612.29005v1",
       "title": "Agentic Behavioral Perception with SubtleLens: Evolving Harnesses for Nonverbal Shifts in Dyadic Interaction",
       "theme": "AI-агенты",
@@ -64,8 +16,8 @@
       "published_at": null
     },
     {
-      "slot": 6,
-      "scheduled_time_iso": "2026-12-20T13:10:00+03:00",
+      "slot": 2,
+      "scheduled_time_iso": "2026-12-21T09:10:00+03:00",
       "arxiv_id": "2612.29127v1",
       "title": "Artificial intelligence assistant versus manual search of national and local clinical guidelines by doctors (Clinical Arena): randomised crossover study",
       "theme": "AI в медицине",
@@ -76,8 +28,8 @@
       "published_at": null
     },
     {
-      "slot": 7,
-      "scheduled_time_iso": "2026-12-20T14:10:00+03:00",
+      "slot": 3,
+      "scheduled_time_iso": "2026-12-21T10:10:00+03:00",
       "arxiv_id": "2612.29307v1",
       "title": "Unveiling Depression on Social Media: Active Learning with Human-in-the-Loop Labeling for Mental Health Data Annotation and Analysis",
       "theme": "AI в медицине",
@@ -88,8 +40,8 @@
       "published_at": null
     },
     {
-      "slot": 8,
-      "scheduled_time_iso": "2026-12-20T15:10:00+03:00",
+      "slot": 4,
+      "scheduled_time_iso": "2026-12-21T11:10:00+03:00",
       "arxiv_id": "2612.28614v1",
       "title": "Substrate Before Synthesis: Facts, Abstractions, Perspectives, and Goals as a Provenance-Typed Memory for Agent Continuity",
       "theme": "AI-агенты",
@@ -100,8 +52,8 @@
       "published_at": null
     },
     {
-      "slot": 9,
-      "scheduled_time_iso": "2026-12-20T16:10:00+03:00",
+      "slot": 5,
+      "scheduled_time_iso": "2026-12-21T12:10:00+03:00",
       "arxiv_id": "2612.28566v1",
       "title": "Few-Shot Transductive Retrieval for Robust MRI Quality Checks",
       "theme": "поиск и работа с информацией",
@@ -112,14 +64,62 @@
       "published_at": null
     },
     {
-      "slot": 10,
-      "scheduled_time_iso": "2026-12-20T17:10:00+03:00",
+      "slot": 6,
+      "scheduled_time_iso": "2026-12-21T13:10:00+03:00",
       "arxiv_id": "2612.29210v1",
       "title": "TriLoupe: A Self-Evolving Multimodal Reasoning Agent for Hierarchical Taxonomic Identification and Discovery",
       "theme": "multimodal AI",
       "score": 32,
       "practicality": "high",
       "post_html": "<b>Multimodal AI: работа с несколькими типами данных</b>\n<i>TriLoupe: A Self-Evolving Multimodal Reasoning Agent for Hierarchical Taxonomic Identification and Discovery</i>\n\nВ центре статьи AI-агента, который помогает AI одновременно работать с несколькими типами данных.\n\n<b>Что сделали:</b> В статье сравнивают подходы и проверяют, что работает лучше и разбирают, как AI может одновременно работать с несколькими типами данных.\n\n<b>Какие проблемы решает:</b> Помогают объединять разные типы данных в одном сценарии и делают AI ближе к реальному способу восприятия информации человеком\n\n<b>Где пригодится:</b> В сервисах, где AI одновременно работает с текстом, изображениями и аудио\n\n<b>Рекомендация:</b> стоит следить, насколько хорошо модель связывает несколько типов данных, а не просто обрабатывает их по отдельности\n\n<b>Вывод:</b> Следующий шаг для multimodal AI — не просто видеть и слышать, а связывать это в полезное действие.\n\n<b>Детали:</b> Jiawei Wang и еще 10 | Artificial Intelligence, Computer Vision, Information Retrieval | 17.12.2026\n\n<a href=\"https://arxiv.org/abs/2612.29210v1\">arXiv</a> | <a href=\"https://arxiv.org/pdf/2612.29210v1\">PDF</a>",
+      "published": false,
+      "published_at": null
+    },
+    {
+      "slot": 7,
+      "scheduled_time_iso": "2026-12-21T14:10:00+03:00",
+      "arxiv_id": "2612.28897v1",
+      "title": "UX-JEPA: Dense Features and World Modeling for Variable-Rate User Web Sessions",
+      "theme": "multimodal AI",
+      "score": 32,
+      "practicality": "high",
+      "post_html": "<b>Multimodal AI: работа с несколькими типами данных</b>\n<i>UX-JEPA: Dense Features and World Modeling for Variable-Rate User Web Sessions</i>\n\nАвторы представили AI-агента, который помогает AI одновременно работать с несколькими типами данных.\n\n<b>Что сделали:</b> Авторы предлагают структуру решения для практического использования и показывают, как AI может одновременно работать с несколькими типами данных.\n\n<b>Какие проблемы решает:</b> Помогают объединять разные типы данных в одном сценарии и делают AI ближе к реальному способу восприятия информации человеком\n\n<b>Где пригодится:</b> В сервисах, где AI одновременно работает с текстом, изображениями и аудио\n\n<b>Рекомендация:</b> стоит следить, насколько хорошо модель связывает несколько типов данных, а не просто обрабатывает их по отдельности\n\n<b>Вывод:</b> Следующий шаг для multimodal AI — не просто видеть и слышать, а связывать это в полезное действие.\n\n<b>Детали:</b> Nicholas Waltz и еще 3 | Computer Vision, Statistical Machine Learning | 17.12.2026\n\n<a href=\"https://arxiv.org/abs/2612.28897v1\">arXiv</a> | <a href=\"https://arxiv.org/pdf/2612.28897v1\">PDF</a>",
+      "published": false,
+      "published_at": null
+    },
+    {
+      "slot": 8,
+      "scheduled_time_iso": "2026-12-21T15:10:00+03:00",
+      "arxiv_id": "2612.28888v1",
+      "title": "History-Aware and Scope-Constrained Skill Evolution for Coding Agents",
+      "theme": "AI-агенты",
+      "score": 32,
+      "practicality": "high",
+      "post_html": "<b>AI-агент: поиск и отбор данных</b>\n<i>History-Aware and Scope-Constrained Skill Evolution for Coding Agents</i>\n\nАвторы представили AI-агента, который помогает AI лучше находить нужные данные и контекст.\n\n<b>Что сделали:</b> Авторы предлагают структуру решения для практического использования и показывают, как AI может лучше находить нужные данные и контекст.\n\n<b>Какие проблемы решает:</b> Снижают долю ручной координации, помогают автоматизировать цепочки действий и делают AI полезнее в сложных workflow\n\n<b>Где пригодится:</b> В автоматизации задач, многошаговых workflow и AI-операторах\n\n<b>Рекомендация:</b> имеет смысл смотреть не только на идею агента, но и на качество orchestration, tool use и контроля ошибок\n\n<b>Вывод:</b> Главный вопрос для агентных систем уже не только в автономности, но и в надежном выполнении цепочки действий.\n\n<b>Детали:</b> Xuyang Zheng и еще 5 | Artificial Intelligence, Natural Language Processing, Software Engineering | 17.12.2026\n\n<a href=\"https://arxiv.org/abs/2612.28888v1\">arXiv</a> | <a href=\"https://arxiv.org/pdf/2612.28888v1\">PDF</a>",
+      "published": false,
+      "published_at": null
+    },
+    {
+      "slot": 9,
+      "scheduled_time_iso": "2026-12-21T16:10:00+03:00",
+      "arxiv_id": "2612.28759v1",
+      "title": "What Do Additional Agents Buy? A Controlled Comparison of Single- & Multi-Agent Systems",
+      "theme": "AI-агенты",
+      "score": 31,
+      "practicality": "high",
+      "post_html": "<b>AI-агент: поиск информации</b>\n<i>What Do Additional Agents Buy? A Controlled Comparison of Single- &amp; Multi-Agent Systems</i>\n\nАвторы представили AI-агента, который помогает AI лучше искать и отбирать нужную информацию.\n\n<b>Что сделали:</b> Авторы собирают прикладную систему под конкретный сценарий и показывают, как AI может лучше искать и отбирать нужную информацию.\n\n<b>Какие проблемы решает:</b> Снижают долю ручной координации, помогают автоматизировать цепочки действий и делают AI полезнее в сложных workflow\n\n<b>Где пригодится:</b> В автоматизации задач, многошаговых workflow и AI-операторах\n\n<b>Рекомендация:</b> имеет смысл смотреть не только на идею агента, но и на качество orchestration, tool use и контроля ошибок\n\n<b>Вывод:</b> Главный вопрос для агентных систем уже не только в автономности, но и в надежном выполнении цепочки действий.\n\n<b>Детали:</b> Max Ruiz Luyten и еще 4 | Artificial Intelligence, Natural Language Processing, cs.MA | 17.12.2026\n\n<a href=\"https://arxiv.org/abs/2612.28759v1\">arXiv</a> | <a href=\"https://arxiv.org/pdf/2612.28759v1\">PDF</a>",
+      "published": false,
+      "published_at": null
+    },
+    {
+      "slot": 10,
+      "scheduled_time_iso": "2026-12-21T17:10:00+03:00",
+      "arxiv_id": "2612.28730v1",
+      "title": "LAM-MathDiag: A Large Multimodal Model for Evidence-Grounded Error Diagnosis in Math Education",
+      "theme": "AI в обучении",
+      "score": 31,
+      "practicality": "high",
+      "post_html": "<b>AI для обучения: работа с несколькими типами данных</b>\n<i>LAM-MathDiag: A Large Multimodal Model for Evidence-Grounded Error Diagnosis in Math Education</i>\n\nВ центре статьи фреймворк, который помогает AI одновременно работать с несколькими типами данных.\n\n<b>Что сделали:</b> В статье предлагают структуру решения для практического использования и разбирают, как AI может одновременно работать с несколькими типами данных.\n\n<b>Какие проблемы решает:</b> Помогают объяснять материал понятнее, подстраивать обучение под человека и снижать барьер входа в сложные темы\n\n<b>Где пригодится:</b> В обучающих сервисах, AI-репетиторах и системах объяснения материала\n\n<b>Рекомендация:</b> имеет смысл смотреть, улучшает ли AI не только ответы, но и само понимание материала\n\n<b>Вывод:</b> Самые интересные AI-идеи для обучения не просто отвечают, а помогают человеку реально понять материал.\n\n<b>Детали:</b> Hao Wu и еще 6 | Artificial Intelligence, Natural Language Processing, Computer Vision | 17.12.2026\n\n<a href=\"https://arxiv.org/abs/2612.28730v1\">arXiv</a> | <a href=\"https://arxiv.org/pdf/2612.28730v1\">PDF</a>",
       "published": false,
       "published_at": null
     }
