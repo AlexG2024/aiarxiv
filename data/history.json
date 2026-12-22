@@ -8710,5 +8710,13 @@
     "practicality": "high",
     "published_at": "2026-12-22T15:22:14.395586+03:00",
     "score": 72
+  },
+  {
+    "arxiv_id": "2612.31645v1",
+    "title": "AgentCore RL Toolkit: Scalable and Portable Reinforcement Learning for Long-Horizon LLM Agents",
+    "theme": "AI-агенты",
+    "practicality": "high",
+    "published_at": "2026-12-22T22:31:16.232352+03:00",
+    "score": 56
   }
 ]
