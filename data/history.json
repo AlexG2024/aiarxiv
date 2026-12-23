@@ -8726,5 +8726,13 @@
     "practicality": "high",
     "published_at": "2026-12-23T14:57:32.796485+03:00",
     "score": 38
+  },
+  {
+    "arxiv_id": "2612.35449v1",
+    "title": "DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation",
+    "theme": "AI-агенты",
+    "practicality": "high",
+    "published_at": "2026-12-23T21:45:36.116607+03:00",
+    "score": 36
   }
 ]
