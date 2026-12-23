@@ -8718,5 +8718,13 @@
     "practicality": "high",
     "published_at": "2026-12-22T22:31:16.232352+03:00",
     "score": 56
+  },
+  {
+    "arxiv_id": "2612.35112v1",
+    "title": "med-e1: Towards Building Action Infrastructure for Medical Agents by Recursive Self-Improvement",
+    "theme": "AI в медицине",
+    "practicality": "high",
+    "published_at": "2026-12-23T14:57:32.796485+03:00",
+    "score": 38
   }
 ]
