@@ -8742,5 +8742,13 @@
     "practicality": "high",
     "published_at": "2026-12-24T15:04:18.683887+03:00",
     "score": 52
+  },
+  {
+    "arxiv_id": "2612.36904v1",
+    "title": "HikmaProf: Design and Evaluation of an Integrated Generative AI Framework for Automated Multimodal Educational Content Generation",
+    "theme": "AI в обучении",
+    "practicality": "high",
+    "published_at": "2026-12-24T21:39:56.246863+03:00",
+    "score": 45
   }
 ]
