@@ -8734,5 +8734,13 @@
     "practicality": "high",
     "published_at": "2026-12-23T21:45:36.116607+03:00",
     "score": 36
+  },
+  {
+    "arxiv_id": "2612.36676v1",
+    "title": "GubRAG: Graph-Unified Bridge for Retrieval-Augmented Generation in Process Industry Settings",
+    "theme": "поиск и работа с информацией",
+    "practicality": "high",
+    "published_at": "2026-12-24T15:04:18.683887+03:00",
+    "score": 52
   }
 ]
