@@ -8758,5 +8758,13 @@
     "practicality": "high",
     "published_at": "2026-12-25T14:54:19.536705+03:00",
     "score": 41
+  },
+  {
+    "arxiv_id": "2612.39217v1",
+    "title": "BioBot: An AI-Powered, Retrieval-Augmented Question-Answering System for Evidence-Grounded Biomedical Learning",
+    "theme": "AI в медицине",
+    "practicality": "high",
+    "published_at": "2026-12-25T21:14:37.126882+03:00",
+    "score": 38
   }
 ]
