@@ -8750,5 +8750,13 @@
     "practicality": "high",
     "published_at": "2026-12-24T21:39:56.246863+03:00",
     "score": 45
+  },
+  {
+    "arxiv_id": "2612.38649v1",
+    "title": "Search-ASR: Training Speech Agents to Search for Entity-Aware Speech Recognition",
+    "theme": "поиск и работа с информацией",
+    "practicality": "high",
+    "published_at": "2026-12-25T14:54:19.536705+03:00",
+    "score": 41
   }
 ]
