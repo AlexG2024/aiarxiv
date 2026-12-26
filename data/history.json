@@ -8766,5 +8766,13 @@
     "practicality": "high",
     "published_at": "2026-12-25T21:14:37.126882+03:00",
     "score": 38
+  },
+  {
+    "arxiv_id": "2612.41457v1",
+    "title": "Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions",
+    "theme": "multimodal AI",
+    "practicality": "high",
+    "published_at": "2026-12-26T14:24:29.734705+03:00",
+    "score": 43
   }
 ]
