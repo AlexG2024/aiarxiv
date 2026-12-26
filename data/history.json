@@ -8782,5 +8782,13 @@
     "practicality": "high",
     "published_at": "2026-12-26T19:55:50.152402+03:00",
     "score": 40
+  },
+  {
+    "arxiv_id": "2612.40984v1",
+    "title": "OneCritic: Unified Video Generation Evaluation via Self-Evolving Harnesses and Verifiable RL",
+    "theme": "AI для видео",
+    "practicality": "high",
+    "published_at": "2026-12-26T23:37:42.818348+03:00",
+    "score": 38
   }
 ]
