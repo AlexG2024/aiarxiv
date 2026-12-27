@@ -8798,5 +8798,13 @@
     "practicality": "high",
     "published_at": "2026-12-27T14:33:05.973731+03:00",
     "score": 38
+  },
+  {
+    "arxiv_id": "2612.40671v1",
+    "title": "Lambda Meta Genesis: A Self-Programming Agent Framework with Scoped Procedural Memory",
+    "theme": "AI-агенты",
+    "practicality": "high",
+    "published_at": "2026-12-27T20:29:27.421697+03:00",
+    "score": 38
   }
 ]
