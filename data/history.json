@@ -8806,5 +8806,13 @@
     "practicality": "high",
     "published_at": "2026-12-27T20:29:27.421697+03:00",
     "score": 38
+  },
+  {
+    "arxiv_id": "2612.41292v1",
+    "title": "Beyond target-score optimization: safety-gated recursive self-improvement of clinical AI agents",
+    "theme": "AI safety и надежность",
+    "practicality": "high",
+    "published_at": "2026-12-28T16:51:17.845384+03:00",
+    "score": 37
   }
 ]
