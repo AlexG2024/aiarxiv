@@ -8822,5 +8822,13 @@
     "practicality": "high",
     "published_at": "2026-12-29T16:15:29.966260+03:00",
     "score": 45
+  },
+  {
+    "arxiv_id": "2612.41901v1",
+    "title": "Personalizing Multimodal Large Language Models: Targets, Capabilities, and Mechanisms",
+    "theme": "multimodal AI",
+    "practicality": "high",
+    "published_at": "2026-12-29T23:49:20.198533+03:00",
+    "score": 44
   }
 ]
