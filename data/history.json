@@ -8814,5 +8814,13 @@
     "practicality": "high",
     "published_at": "2026-12-28T16:51:17.845384+03:00",
     "score": 37
+  },
+  {
+    "arxiv_id": "2612.41652v1",
+    "title": "Face2Blood: A Physiological Foundation Model for Predicting Blood-Related Health Indicators from Face Videos",
+    "theme": "AI в медицине",
+    "practicality": "high",
+    "published_at": "2026-12-29T16:15:29.966260+03:00",
+    "score": 45
   }
 ]
