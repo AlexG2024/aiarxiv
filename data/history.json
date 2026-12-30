@@ -8838,5 +8838,13 @@
     "practicality": "high",
     "published_at": "2026-12-30T15:29:57.950754+03:00",
     "score": 40
+  },
+  {
+    "arxiv_id": "2612.44590v1",
+    "title": "AFORTS: Reflective Tree Search with Pareto Guidance for Agentic Workflow Optimization",
+    "theme": "поиск и работа с информацией",
+    "practicality": "high",
+    "published_at": "2026-12-30T22:50:44.016602+03:00",
+    "score": 37
   }
 ]
