@@ -8854,5 +8854,13 @@
     "practicality": "high",
     "published_at": "2026-12-31T15:50:53.258722+03:00",
     "score": 38
+  },
+  {
+    "arxiv_id": "2612.46468v1",
+    "title": "Agentic IoT Benchmarking Through End-to-End Evaluation of Small-Large Model Collaboration",
+    "theme": "AI-агенты",
+    "practicality": "high",
+    "published_at": "2026-12-31T23:22:10.932084+03:00",
+    "score": 37
   }
 ]
