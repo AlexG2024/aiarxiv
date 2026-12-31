@@ -8846,5 +8846,13 @@
     "practicality": "high",
     "published_at": "2026-12-30T22:50:44.016602+03:00",
     "score": 37
+  },
+  {
+    "arxiv_id": "2612.46430v1",
+    "title": "VisualFD-27k: Building 27k-Hour Audio-Visual Full-Duplex Dialogue with Streaming Causal Vision-Speech Rollout",
+    "theme": "multimodal AI",
+    "practicality": "high",
+    "published_at": "2026-12-31T15:50:53.258722+03:00",
+    "score": 38
   }
 ]
