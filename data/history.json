@@ -8870,5 +8870,13 @@
     "practicality": "high",
     "published_at": "2027-01-01T16:22:02.085567+03:00",
     "score": 49
+  },
+  {
+    "arxiv_id": "2612.48712v1",
+    "title": "TRIAGE: Trustworthy Retrieval-based Interpretability with Abstention for Grounded Explanations in Clinical Decision Support System",
+    "theme": "AI в медицине",
+    "practicality": "high",
+    "published_at": "2027-01-01T23:57:13.075495+03:00",
+    "score": 41
   }
 ]
