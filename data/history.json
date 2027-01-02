@@ -8886,5 +8886,13 @@
     "practicality": "high",
     "published_at": "2027-01-02T14:55:36.365888+03:00",
     "score": 39
+  },
+  {
+    "arxiv_id": "2612.50420v1",
+    "title": "Arena-OM: Agent Harness for Ontology Matching Evaluation",
+    "theme": "AI-агенты",
+    "practicality": "high",
+    "published_at": "2027-01-02T20:50:33.914122+03:00",
+    "score": 38
   }
 ]
