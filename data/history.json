@@ -8878,5 +8878,13 @@
     "practicality": "high",
     "published_at": "2027-01-01T23:57:13.075495+03:00",
     "score": 41
+  },
+  {
+    "arxiv_id": "2612.51000v1",
+    "title": "SuperMem: Omni-Native Super-Hypergraph Memory for LLM Agents",
+    "theme": "AI-агенты",
+    "practicality": "high",
+    "published_at": "2027-01-02T14:55:36.365888+03:00",
+    "score": 39
   }
 ]
